@@ -6,8 +6,8 @@ GREY, BLUE, ORANGE, INK, SEC, GRID, BG, CARD = "#8f8d86", "#2a78d6", "#eb6834", 
 plt.rcParams.update({"font.family": "DejaVu Sans"})
 fig = plt.figure(figsize=(16, 9), facecolor=BG)
 ax = fig.add_axes([0, 0, 1, 1]); ax.axis("off"); ax.set_xlim(0, 16); ax.set_ylim(0, 9)
-ax.text(0.8, 8.32, "The looped and no-loop versions differ in one thing only: the loop", fontsize=28, fontweight="bold", color=INK, va="center")
-ax.text(0.8, 7.7, "How every pair of adapters for Qwen3.5 and Qwen3.6 was trained and tested.", fontsize=16, color=SEC, va="center")
+ax.text(0.8, 8.32, "Same examples, same training, same test: only the loop differs", fontsize=28, fontweight="bold", color=INK, va="center")
+ax.text(0.8, 7.7, "For Qwen3.5 and Qwen3.6 we trained two adapters each time, one with a loop and one without, and treated them identically.", fontsize=16, color=SEC, va="center")
 def card(x, w, step, title, lines):
     ax.add_patch(FancyBboxPatch((x, 0.85), w, 6.05, boxstyle="round,pad=0,rounding_size=0.12", fc=CARD, ec="none"))
     ax.text(x + 0.35, 6.45, step, fontsize=13.5, color=SEC, va="center", fontweight="bold")
