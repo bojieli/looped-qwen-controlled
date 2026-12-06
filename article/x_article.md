@@ -20,7 +20,7 @@ We tested small looped adapters on eight open models, in more than 60 training r
 
 A looped transformer runs a block of middle layers more than once per token with shared weights. The idea is to move some reasoning into depth, so less of it has to be written out as thinking tokens.
 
-A looped adapter retrofits this onto a pretrained model. The base weights stay frozen. LoRA adapters and a learned gate, which controls how much of the first pass's output the second pass sees, are trained with SFT for a few hundred to a couple of thousand steps on a few thousand concise reasoning traces. Adapters of this kind have been published for Qwen, with reports of much shorter reasoning and, on Qwen4, higher benchmark scores.
+A looped adapter retrofits this onto a pretrained model. The base weights stay frozen. LoRA adapters and a learned gate, which controls how much of the first pass's output the second pass sees, are trained with SFT for a few hundred to a couple of thousand steps on a few thousand concise reasoning traces. The design tested here is by Jason Titus ([@jasontitus](https://x.com/jasontitus)), who published the code ([loopedqwen](https://github.com/jasontitus/loopedqwen), [loopedqwen-next](https://github.com/jasontitus/loopedqwen-next)) and adapters for Qwen3.8-27B and Qwen4, with reports of much shorter reasoning and, on Qwen4, higher benchmark scores. Our training code is built on his, and this study would not exist without his open release.
 
 ## Most of the saving comes from the SFT data, not the loop
 
@@ -28,7 +28,7 @@ The looped adapter differs from the stock model in two ways: it has a loop, and 
 
 ![How each pair of adapters was made and tested: the same 7,320 training examples, the same 1,800 steps of supervised fine-tuning with the model frozen, and the same benchmarks under the same thinking budget](fig9_method.png)
 
-For Qwen3.5 and Qwen3.6, both arms see the same 7,320 examples for 1,800 steps. Most are reasoning traces from two public Qwen3.8-27B distillation sets (Qwen3.8-27B-Distillation-40K and Qwen3.8-27B-multi-turn-agent-sft). The rest are program-tracing exercises and problems from the GSM8K, MATH and LeetCode training splits that the base model answered correctly without thinking. Evaluation is on 150 problems each from GSM8K, MATH-500 and MMLU-Pro, with the same thinking budget for every arm.
+For Qwen3.5 and Qwen3.6, both arms see the same 7,320 examples for 1,800 steps. Most are reasoning traces from two public Qwen3.8-27B distillation sets ([Qwen3.8-27B-Distillation-40K](https://huggingface.co/datasets/meromorphic/Qwen3.8-27B-Distillation-40K) and [Qwen3.8-27B-multi-turn-agent-sft](https://huggingface.co/datasets/ukisai/Qwen3.8-27B-multi-turn-agent-sft)), the sources used in the original recipe. The rest are program-tracing exercises and problems from the GSM8K, MATH and LeetCode training splits that the base model answered correctly without thinking. Evaluation is on 150 problems each from GSM8K, MATH-500 and MMLU-Pro, with the same thinking budget for every arm.
 
 Here is the opening question again with the control added.
 
@@ -94,8 +94,8 @@ We trained four arms on that data, two seeds each: the no-loop control and three
 ![The three looped designs tried on Qwen4: one gate for the whole model, the same gate made easier to open, and a separate gate for every token](fig10_three_designs.png)
 
 - **The original design has one scalar gate for the whole model.** This is the design that works on Qwen3.5 and Qwen3.6.
-- **The revised design, from the same author, makes that gate easier to open.** The first pass's signal is RMS-matched and the gate gets a 12× learning rate.
-- **The third design has a per-token gate,** computed from each token's hidden state, as Z.ai describes for GLM-5.4.
+- **The revised design, also by Jason Titus, makes that gate easier to open.** The first pass's signal is RMS-matched and the gate gets a 12× learning rate.
+- **The third design has a per-token gate,** computed from each token's hidden state, as Z.ai describes for [GLM-5.4](https://z.ai/blog/glm-5.4).
 
 ![Mean thinking tokens and accuracy on Qwen4 for the stock model, the no-loop control and three looped designs](fig4_qwen4.png)
 
@@ -107,7 +107,7 @@ SFT itself did change Qwen4, but only to reproduce something it already has. Eve
 
 ## Two reported score gains on Qwen4 come from noise and a token limit, not the loop
 
-The three designs above are our own training runs. To rule out a difference in training, we also evaluated the adapter already published for Qwen4, exactly as released.
+The three designs above are our own training runs. To rule out a difference in training, we also evaluated the Qwen4 adapter published by Jason Titus, exactly as released.
 
 **The reported LiveCodeBench gain, from 48.3% to 66.7%, did not appear in three reruns.**
 
@@ -139,7 +139,7 @@ Without a thinking budget, fine-tuned models sometimes emit end-of-turn inside t
 
 **A small looped adapter can shorten thinking further, but only on some models.** On Qwen3.5 and Qwen3.6 the effect is real, repeatable and removed by the gate ablation. On the other six models, Qwen4 among them, it is missing or unreliable.
 
-**A small looped adapter never made a model more accurate.** That does not mean looping cannot. Z.ai reports that GLM-5.4, which loops, is more accurate and writes 10–14% less than an iso-parameter non-looped model. But Z.ai continued training the whole model with about 10% of its original training compute. Our adapters train for at most a couple of thousand steps and their gates barely open. The two results are consistent: a second pass may be worth having, but only if the model is trained enough to use it.
+**A small looped adapter never made a model more accurate.** That does not mean looping cannot. [Z.ai reports](https://z.ai/blog/glm-5.4) that GLM-5.4, which loops, is more accurate and writes 10–14% less than an iso-parameter non-looped model. But Z.ai continued training the whole model with about 10% of its original training compute. Our adapters train for at most a couple of thousand steps and their gates barely open. The two results are consistent: a second pass may be worth having, but only if the model is trained enough to use it.
 
 ## Questions we cannot answer yet
 
@@ -147,4 +147,11 @@ Without a thinking budget, fine-tuned models sometimes emit end-of-turn inside t
 - Why does the same recipe leave the gate useless on Qwen4?
 - If labs can now train thinking length directly, as Qwen4 suggests, what is left for adapters to save?
 
-Code, training data and per-problem outputs for every run: https://github.com/bojieli/looped-qwen-controlled. Adapter checkpoints: https://huggingface.co/boj-pine/looped-qwen-controlled-adapters.
+## Code, data and references
+
+- Our code, training data and per-problem outputs for every run: https://github.com/bojieli/looped-qwen-controlled
+- Our adapter checkpoints: https://huggingface.co/boj-pine/looped-qwen-controlled-adapters
+- Jason Titus ([@jasontitus](https://x.com/jasontitus)), the looped adapter design, code and published adapters: https://github.com/jasontitus/loopedqwen and https://github.com/jasontitus/loopedqwen-next
+- Z.ai, GLM-5.4 announcement: https://z.ai/blog/glm-5.4
+- Training data sources: [Qwen3.8-27B-Distillation-40K](https://huggingface.co/datasets/meromorphic/Qwen3.8-27B-Distillation-40K), [Qwen3.8-27B-multi-turn-agent-sft](https://huggingface.co/datasets/ukisai/Qwen3.8-27B-multi-turn-agent-sft), and the GSM8K, MATH and LeetCode training splits
+- Benchmarks: GSM8K, MATH-500, MMLU-Pro, AIME 2024 and 2025, LiveCodeBench v6
