@@ -36,7 +36,7 @@ The published results did not separate the two. So we set one rule. Every time w
 
 ![How each pair of adapters was made and tested: the same 7,320 training examples, the same 1,800 steps of supervised fine-tuning with the model frozen, and the same tests under the same cap on thinking](fig9_method.png)
 
-Both versions are trained by supervised fine-tuning, or SFT: the model is shown a question with a worked answer and nudged to reproduce it, and only the small adapter changes. Both see the same 7,320 examples, rebuilt from the original author's public sources and filtered for length, for 1,800 steps. Both are then tested under the same cap on thinking, and a model that tries to stop mid-thought is made to finish and answer.
+Both versions are trained by supervised fine-tuning, or SFT: the model is shown a question with a worked answer and nudged to reproduce it, and only the small adapter changes. Both see the same 7,320 examples for 1,800 steps. Most are worked solutions from two public datasets of Qwen3.8-27B answers (Qwen3.8-27B-Distillation-40K and Qwen3.8-27B-multi-turn-agent-sft). The rest are program-tracing exercises and problems from the training portions of GSM8K, MATH and LeetCode that the model itself answered correctly without thinking. None of the test problems, such as MATH-500, are among them. Both are then tested under the same cap on thinking, and a model that tries to stop mid-thought is made to finish and answer.
 
 Here is the same question again, with that third version added in the middle.
 

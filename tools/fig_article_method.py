@@ -6,25 +6,25 @@ GREY, BLUE, ORANGE, INK, SEC, GRID, BG, CARD = "#8f8d86", "#2a78d6", "#eb6834", 
 plt.rcParams.update({"font.family": "DejaVu Sans"})
 fig = plt.figure(figsize=(16, 9), facecolor=BG)
 ax = fig.add_axes([0, 0, 1, 1]); ax.axis("off"); ax.set_xlim(0, 16); ax.set_ylim(0, 9)
-ax.text(0.8, 8.32, "Same examples, same training, same test: only the loop differs", fontsize=28, fontweight="bold", color=INK, va="center")
-ax.text(0.8, 7.7, "For Qwen3.5 and Qwen3.6 we trained two adapters each time, one with a loop and one without, and treated them identically.", fontsize=16, color=SEC, va="center")
-def card(x, w, step, title, lines):
+ax.text(0.8, 8.05, "For Qwen3.5 and Qwen3.6 we trained two adapters each time, \none with a loop and one without, and treated them identically", fontsize=25, fontweight="bold", color=INK, va="center", linespacing=1.35)
+def card(x, w, step, title, lines, gap=0.36, big_fs=16):
     ax.add_patch(FancyBboxPatch((x, 0.85), w, 6.05, boxstyle="round,pad=0,rounding_size=0.12", fc=CARD, ec="none"))
     ax.text(x + 0.35, 6.45, step, fontsize=13.5, color=SEC, va="center", fontweight="bold")
     ax.text(x + 0.35, 6.0, title, fontsize=21, fontweight="bold", color=INK, va="center")
     y = 5.3
     for big, small in lines:
-        ax.text(x + 0.35, y, big, fontsize=16, fontweight="bold", color=INK, va="center")
+        ax.text(x + 0.35, y, big, fontsize=big_fs, fontweight="bold", color=INK, va="center")
         ax.text(x + 0.35, y - 0.3, small, fontsize=12.5, color=SEC, va="top", linespacing=1.35)
-        y -= 0.3 + 0.27 * (small.count("\n") + 1) + 0.36
+        y -= 0.3 + 0.27 * (small.count("\n") + 1) + gap
     return y
 def arrow(x0, x1):
     ax.add_patch(FancyArrowPatch((x0, 4.0), (x1, 4.0), arrowstyle="-|>", mutation_scale=26, lw=2.5, color=SEC))
 card(0.8, 4.5, "STEP 1", "Same examples",
-     [("7,320 examples", "rebuilt from the original author's\npublic sources"),
-      ("4,557 with reasoning", "worked solutions to math, coding and\nlogic problems, about 1,800 tokens each"),
-      ("2,763 with no reasoning", "including 881 problems the model\nitself answered correctly without thinking"),
-      ("Filtered", "too long to fit, or reasoning under\n550 characters; no test problems")])
+     [("7,320 examples in total", "4,557 with reasoning, 2,763 without"),
+      ("Qwen3.8-27B-Distillation-40K", "3,456 math, code and logic solutions"),
+      ("Qwen3.8-27B-multi-turn-agent-sft", "857 bug-fixing sessions, with reasoning"),
+      ("Program-tracing exercises", "1,244, with verified outputs"),
+      ("GSM8K, MATH and LeetCode", "881 training-set problems the model itself\nanswered correctly without thinking, twice")], gap=0.3, big_fs=14.5)
 arrow(5.38, 5.82)
 y = card(5.9, 4.3, "STEP 2", "Same training",
      [("Supervised fine-tuning", "show a question with its worked answer,\nnudge the model to reproduce it"),
@@ -39,5 +39,5 @@ card(10.8, 4.4, "STEP 3", "Same test, same cap",
       ("16,384 tokens per answer", "for every version, the original included"),
       ("Thinking ends at 14,336", "with the stop sentence from Qwen's\nown documentation"),
       ("Must answer", "a model that tries to stop mid-thought\nis made to finish and answer")])
-ax.text(0.8, 0.42, "Qwen4 was trained and paired the same way on its own examples: 2,185 of its own correct solutions, chosen for being much shorter than its usual reasoning.", fontsize=12.5, color=SEC, va="center")
+ax.text(0.8, 0.42, "Dropped: examples too long to fit in training, or with reasoning under 550 characters. No test problem, MATH-500 included, is in the training set.\nQwen4 was trained and paired the same way on its own examples: 2,185 of its own correct solutions, chosen for being much shorter than its usual reasoning.", fontsize=12, color=SEC, va="center", linespacing=1.5)
 fig.savefig("article/fig9_method.png", dpi=120, facecolor=BG); plt.close(fig)
