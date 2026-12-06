@@ -30,17 +30,17 @@ for ax, (name, n, ours, claim, wl) in zip(axes, suites):
     ax.tick_params(length=0, colors=SEC); ax.yaxis.grid(True, color=GRID, lw=1); ax.set_axisbelow(True)
     for s in ax.spines.values(): s.set_visible(False)
     ax.set_title(f"{name}  ·  {n} problems", loc="left", color=INK, fontsize=12.5, fontweight="bold", pad=10)
-    ax.text(0.0, -0.17, f"Paired over 3 runs, looped vs stock: {wl}", transform=ax.transAxes, color=SEC, fontsize=10)
+    ax.text(0.0, -0.17, "Solved by one only: looped {}, stock {}".format(*[x.strip(" +"+chr(8722)) for x in wl.split("/")]), transform=ax.transAxes, color=SEC, fontsize=10)
 axes[0].set_ylabel("Problems solved (%)", color=SEC)
 fig.text(0.06, 0.935, "Qwen4: the published gains from looping do not appear in three reruns", fontsize=16, fontweight="bold", color=INK)
 fig.text(0.06, 0.885, "The released adapter, run with its author's own serving code, test harness, prompts, grader and settings. "
-         "Three independent runs per arm.", fontsize=10.5, color=SEC)
+         "Three independent runs per model.", fontsize=10.5, color=SEC)
 h = [Line2D([], [], marker="D", ls="", ms=9, mfc=BG, mec=SEC, mew=2, label="Published (single run)"),
      Line2D([], [], marker="o", ls="", ms=9, color=SEC, mec=BG, label="Our runs"),
      Line2D([], [], color=SEC, lw=2, label="Mean of our runs"),
      Line2D([], [], marker="s", ls="", ms=9, color="#8f8d86", label="Stock model"),
      Line2D([], [], marker="s", ls="", ms=9, color=ORANGE, label="Looped adapter")]
 fig.legend(handles=h, loc="upper left", bbox_to_anchor=(0.055, 0.86), ncol=5, frameon=False, fontsize=10, labelcolor=INK, handletextpad=0.4, columnspacing=1.6)
-fig.text(0.06, 0.035, "Between two runs of the same stock model, 6–12 of 60 LiveCodeBench results and 1–3 of 30 AIME results flip. "
+fig.text(0.06, 0.035, "Between two runs of the same unmodified model, 6–12 of 60 LiveCodeBench results and 1–3 of 30 AIME results flip. "
          "Y-axes are zoomed and differ between panels.", fontsize=9.5, color=SEC)
 fig.savefig("article/fig6_recheck.png", dpi=200, facecolor=BG)
