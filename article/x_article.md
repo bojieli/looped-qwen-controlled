@@ -109,7 +109,13 @@ This made our first attempt on Qwen4 fail in an instructive way. The short reaso
 
 We built new examples. We had Qwen4 solve problems from public practice sets many times over, checked every answer, and kept only correct solutions that were much shorter than its usual reasoning. That gave us 2,185 examples, typically 65% shorter, none of them overlapping with any test.
 
-We then trained four versions, twice each: one without a loop, and three with different looped designs. The first was the original design. The second was a revised design from the same author. The third copied a gate used in a commercial looped model.
+We then trained four versions, twice each: one without a loop, and three with different looped designs. The three designs differ in the gate that sits between the first and second pass.
+
+![The three looped designs tried on Qwen4: one gate for the whole model, the same gate made easier to open, and a separate gate for every token](fig10_three_designs.png)
+
+- **The original design has one gate for the whole model.** The second pass sees a small, learned share of what the first pass produced. This is the design that works on Qwen3.5 and Qwen3.6.
+- **The revised design, from the same author, makes that gate easier to open.** The first pass's signal is rescaled to full strength and the gate is trained twelve times faster.
+- **The third design gives every token its own gate.** Each token decides for itself how much of each pass to keep. Z.ai describes this kind of gate for its looped model GLM-5.4.
 
 ![Mean thinking tokens and accuracy on Qwen4 for the original model, the no-loop version and three looped designs](fig4_qwen4.png)
 
@@ -132,8 +138,6 @@ The looped adapter published for Qwen4 reports that it raises the score on a cod
 On the coding test, the original Qwen4 averaged 61.1% and the looped adapter 60.0%. On the two contest math tests the results were 91.1% against 90.0%, and 88.9% against 91.1%. We found no gain.
 
 Counting problem by problem tells the same story. On coding, the looped adapter solved 14 problems the original missed and missed 16 the original solved. On the two contest math tests those counts were 2 against 3, and 3 against 1. We also repeated everything with the same cap on thinking for both models, and the picture did not change.
-
-The likely reason is chance. Run the very same unmodified model twice on these 60 coding problems, and between 6 and 12 of the results flip. One run on 60 problems cannot tell 48% from 67%. We sent our results to the author and have not yet had a reply. We will update this article if we do.
 
 **The reported contest math gain, from 40% to 60%, is explained by a 4,096-token limit.**
 

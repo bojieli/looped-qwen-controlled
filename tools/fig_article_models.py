@@ -26,7 +26,7 @@ for y, (name, v, col) in zip([2, 1, 0], rows):
     ax.text(-45, y, name, va="center", ha="right", fontsize=31, color=INK)
 ax.set_xlim(0, 3300); ax.set_ylim(-0.5, 2.5)
 fig.text(0.05, 0.045, "Thinking tokens per grade-school math problem, average of five training runs", fontsize=21, color=SEC)
-fig.savefig("article/cover.png", dpi=100, facecolor=BG); plt.close(fig)
+fig.savefig("article/cover_qwen36_bars.png", dpi=100, facecolor=BG); plt.close(fig)
 print("cover", round(stock), round(ctrl), round(loop))
 
 # ---------- eight models ----------
@@ -76,3 +76,20 @@ ax.set_xticks([-75, -50, -25, 0, 25]); ax.set_xticklabels(["−75%", "−50%", "
 ax.text(-45, n - 0.42, "← loop thinks less", ha="center", va="bottom", fontsize=14, color=SEC); ax.text(25, n - 0.42, "loop thinks more →", ha="center", va="bottom", fontsize=14, color=SEC)
 fig.text(0.05, 0.028, "Tests: grade-school math, competition math and a mixed-subject exam where run. Qwen4: competition math, contest math and coding.\n* Tested before we gave every model the same cap on thinking, so these three are weaker evidence.", fontsize=12.5, color=SEC, va="bottom", linespacing=1.5)
 fig.savefig("article/fig8_eight_models.png", dpi=120, facecolor=BG); plt.close(fig)
+
+# ---------- cover: the eight-model result, simplified (5:2) ----------
+fig = plt.figure(figsize=(20, 8), facecolor=BG)
+fig.text(0.04, 0.875, "Can a small looped adapter make a model think less?", fontsize=40, fontweight="bold", color=INK, va="center")
+fig.text(0.04, 0.775, "On two of the eight models we tested, yes. On the other six, no.", fontsize=26, color=SEC, va="center")
+ax = fig.add_axes([0.2, 0.09, 0.76, 0.56]); ax.set_facecolor(BG)
+for sp in ax.spines.values(): sp.set_visible(False)
+ax.tick_params(length=0, colors=SEC)
+ax.axvspan(-90, 0, color=ORANGE, alpha=0.06, lw=0); ax.axvline(0, color=INK, lw=2, zorder=2)
+for k, (name, sub, d, verdict) in enumerate(M):
+    y = n - 1 - k; good = name in ("Qwen3.6-35B", "Qwen3.5-35B")
+    ax.scatter(d, [y] * len(d), s=330, color=ORANGE if good else GREY, edgecolor=BG, linewidth=1.5, alpha=0.9, zorder=3)
+    ax.text(-0.02, y, name, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=22, fontweight="bold" if good else "normal", color=INK)
+ax.set_xlim(-90, 50); ax.set_ylim(-0.6, n - 0.4); ax.set_yticks([]); ax.set_xticks([])
+ax.text(-45, n - 0.3, "← thinks less with the loop", ha="center", va="bottom", fontsize=20, color=SEC)
+ax.text(25, n - 0.3, "thinks more →", ha="center", va="bottom", fontsize=20, color=SEC)
+fig.savefig("article/cover.png", dpi=100, facecolor=BG); plt.close(fig)

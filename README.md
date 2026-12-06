@@ -6,9 +6,7 @@ This repository holds the code, training data, per-problem model outputs and fig
 article in [`article/x_article.md`](article/x_article.md). Adapter checkpoints are on Hugging Face:
 <https://huggingface.co/boj-pine/looped-qwen-controlled-adapters>.
 
-![Qwen3.6 thinking tokens: original, trained without a loop, trained with a loop](article/cover.png)
-
-![Across eight models, the loop cuts thinking reliably on only two](article/fig8_eight_models.png)
+![Across eight models, a looped adapter cuts thinking reliably on only two](article/fig8_eight_models.png)
 
 ## What a looped adapter is
 

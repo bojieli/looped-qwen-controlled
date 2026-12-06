@@ -6,7 +6,7 @@ md = open('article/x_article.md').read().strip().split('\n\n')
 def inl(t):
     t = html.escape(t, quote=False); t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
     return re.sub(r'(https://[^\s<]+[^\s<.])', r'<a href="\1">\1</a>', t)
-body = ['<figure><img src="cover.png" alt="Cover image: thinking tokens for original Qwen3.6, trained without a loop, and trained with a loop" width="2000" height="800"><figcaption><span class="fn">Cover</span> Cover image for the X article (5:2), not part of the body</figcaption></figure>']; toc = []; n = 0; s = 0
+body = ['<figure><img src="cover.png" alt="Cover image: for eight models, how much more or less the looped adapter thinks than the same training without a loop" width="2000" height="800"><figcaption><span class="fn">Cover</span> Cover image for the X article (5:2), not part of the body</figcaption></figure>']; toc = []; n = 0; s = 0
 for b in md[1:]:
     if b.startswith('## '):
         s += 1; t = b[3:]; toc.append(f'<li><a href="#s{s}">{inl(t)}</a></li>'); body.append(f'<h2 id="s{s}">{inl(t)}</h2>')
