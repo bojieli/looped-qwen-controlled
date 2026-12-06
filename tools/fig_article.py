@@ -70,7 +70,7 @@ fig = base("Qwen3.5 and Qwen3.6: looping cuts thinking beyond fine-tuning",
            "Mean thinking tokens per problem. Accuracy in brackets.",
            "150 problems per test (GSM8K, MATH-500, MMLU-Pro), with the same cap on thinking for every model.\n"
            "Qwen3.6-35B: average of 5 independent training runs. Qwen3.5-35B: average of 2; the stock model was not run on the mixed-subject exam.")
-legend(fig, [("Stock model", GREY), ("Same training, no loop", BLUE), ("Looped adapter", ORANGE)])
+legend(fig, [("Original model", GREY), ("Same training, no loop", BLUE), ("Looped adapter", ORANGE)])
 D = {("Qwen3.6-35B", "GSM8K"): [(2822, 96.7), (747, 96.5), (268, 95.3)], ("Qwen3.6-35B", "MATH-500"): [(6243, 94.0), (1918, 92.9), (1286, 91.2)],
      ("Qwen3.6-35B", "MMLU-Pro"): [(6051, 85.3), (1697, 84.0), (1134, 83.1)],
      ("Qwen3.5-35B", "GSM8K"): [(3118, 96.7), (597, 96.7), (285, 97.3)], ("Qwen3.5-35B", "MATH-500"): [(6177, 93.3), (2555, 90.7), (1072, 92.3)],
@@ -93,10 +93,10 @@ fig.savefig("article/fig2_qwen36_loop.png", dpi=120, facecolor=BG); plt.close(fi
 # ---------- 3. link cut ----------
 fig = base("Cut the link between passes and the long reasoning returns",
            "Qwen3.6-35B on grade-school math, mean thinking tokens per problem. \"Link cut\" is the same looped adapter with the gate forced\nto zero at test time, so the second pass no longer sees the first.",
-           "150 grade-school math problems, same cap on thinking. Accuracy: stock 96.7%, link cut 96.7%, no loop 96.0%, looped 97.3%.\n"
-           "A second, independently trained adapter gives the same pattern: 269 tokens looped, 2,334 with the link cut. Longer on 150 of 150 problems for both adapters.")
+           "150 grade-school math problems, same cap on thinking. Accuracy: original 96.7%, link cut 96.7%, no loop 96.0%, looped 97.3%.\n"
+           "Two more separately trained adapters give the same pattern (276 to 2,343 and 269 to 2,334). Longer on 150 of 150 problems for all three.")
 ax = fig.add_axes([0.24, 0.17, 0.68, 0.55])
-panel(ax, "", [("Stock model", 2822, GREY, ""), ("Looped adapter,\nlink cut", 2145, ORANGE, "second pass no longer sees the first"),
+panel(ax, "", [("Original model", 2822, GREY, ""), ("Looped adapter,\nlink cut", 2145, ORANGE, "second pass no longer sees the first"),
                ("Same training,\nno loop", 676, BLUE, ""), ("Looped adapter", 253, ORANGE, "second pass reads the first through a gate about 1% open")], 4300, ticks=[0, 1000, 2000, 3000])
 ax.set_yticklabels(ax.get_yticklabels(), fontsize=16)
 fig.savefig("article/fig3_link_cut.png", dpi=120, facecolor=BG); plt.close(fig)
@@ -145,9 +145,9 @@ fig = base("A tight token limit turns a 91% test into a coin flip",
            "Contest math (AIME 2024, 30 problems), Qwen4-35B. Each dot is one full run; the line is the average of three.",
            "\"Within 4,096 tokens\" counts only answers that were both correct and finished inside 4,096 tokens, recounted from the same three runs.\n"
            "12–13 of the 30 problems need more than 4,096 tokens, for both models. Diamonds: a typical community report under this limit (40% and 60%, one run each).")
-legend(fig, [("Stock model", "#8f8d86"), ("Looped adapter, 3 passes", ORANGE)])
-R = {"No tight limit": {"Stock model": [27, 27, 28], "Looped adapter": [26, 27, 28]},
-     "Within 4,096 tokens": {"Stock model": [14, 17, 17], "Looped adapter": [15, 18, 18]}}
+legend(fig, [("Original model", "#8f8d86"), ("Looped adapter, 3 passes", ORANGE)])
+R = {"No tight limit": {"Original model": [27, 27, 28], "Looped adapter": [26, 27, 28]},
+     "Within 4,096 tokens": {"Original model": [14, 17, 17], "Looped adapter": [15, 18, 18]}}
 for c, (name, arms) in enumerate(R.items()):
     ax = fig.add_axes([0.1 + c * 0.45, 0.2, 0.36, 0.5]); clean(ax)
     for k, ((arm, v), col) in enumerate(zip(arms.items(), ["#8f8d86", ORANGE])):
