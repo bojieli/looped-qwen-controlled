@@ -86,8 +86,10 @@ connectors. `q4_*` and `q4c_*` are Qwen4.
 - `loopedqwen/` is derived from [jasontitus/loopedqwen](https://github.com/jasontitus/loopedqwen)
   at commit `556e3e6c446a0323f672390d5ca05ad9ab2e3e84` (MIT, copyright Jason Titus; licence kept in
   `loopedqwen/LICENSE`). We added the matched no-loop control, the per-token gate, the test-time
-  link ablations and thinking-budget support. Its bundled data, archive and old runs are not
-  included. The Qwen4 scripts build on
+  link ablations and thinking-budget support. Its archive and old runs are not
+  included. `loopedqwen/data/` holds the two task modules the trainer imports, the first-stage
+  training file (`distilled_coding.jsonl`) and the rebuilt public training set (`v3_bugopt/`) that
+  `tools/prep_v3.py` turns into the per-model files in `data_gen/`. The Qwen4 scripts build on
   [jasontitus/loopedqwen-next](https://github.com/jasontitus/loopedqwen-next).
 - Everything else in this repository is ours and is released under the MIT licence (`LICENSE`).
 - Training and test problems come from public datasets and remain under their own terms: GSM8K,
