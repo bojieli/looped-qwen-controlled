@@ -3,17 +3,19 @@
 Can a small "looped" adapter make Qwen think less? **Yes for Qwen3.5 and Qwen3.6, no for Qwen4.**
 
 This repository holds the code, training data, per-problem model outputs and figures behind the
-article in [`article/article.md`](article/article.md). Adapter checkpoints are on Hugging Face:
+article in [`article/x_article.md`](article/x_article.md). Adapter checkpoints are on Hugging Face:
 <https://huggingface.co/boj-pine/looped-qwen-controlled-adapters>.
 
-![Same question, two models](article/fig0_same_question.png)
+![Qwen3.6 thinking tokens: original, trained without a loop, trained with a loop](article/cover.png)
+
+![Across eight models, the loop cuts thinking reliably on only two](article/fig8_eight_models.png)
 
 ## What a looped adapter is
 
 A looped model runs a block of its middle layers twice per token. A looped adapter retrofits this
 onto an existing model: the base weights stay frozen, and a small set of low-rank weight updates plus
 a gate (which controls how much of the first pass the second pass sees) is trained for a few hundred
-steps on concise reasoning examples. The claim under test is that this makes a model reason in fewer
+to a couple of thousand steps on concise reasoning examples. The claim under test is that this makes a model reason in fewer
 "thinking" tokens, and more accurately.
 
 ## What we did
@@ -38,7 +40,7 @@ with the same thinking budget, across several training seeds.
   65-76% with no loop.
 - **On Qwen3.5/3.6 the loop adds a real, causal cut.** Zeroing the gate at test time, so the second
   pass cannot see the first, takes GSM8K reasoning from 253 tokens back to 2,145 (longer on 150 of
-  150 problems, two seeds).
+  150 problems, three seeds). Replacing the first pass's output with a constant does the same.
 - **On Qwen4 nothing separates from fine-tune only**, and fine-tuning on concise traces only
   reproduces Qwen4's built-in low-effort setting. Stock Qwen4 already thinks 6-18x less than stock
   Qwen3.6 on the same problems.
@@ -46,6 +48,9 @@ with the same thinking budget, across several training seeds.
 - **The published Looped Qwen4 gains did not reproduce** in three reruns with the author's own code
   and settings (LiveCodeBench v6: stock 61.1%, looped 60.0%; published 48.3% -> 66.7%). Two runs of
   the same stock model disagree on 6-12 of the 60 problems.
+- **A widely shared AIME 2024 result (40% -> 60% at a 4,096-token limit) is the limit, not the loop.**
+  12-13 of the 30 problems need more than 4,096 tokens for both models. Recounting our three
+  full-length runs under that limit gives 53% stock and 57% looped; with room to finish, 91% and 90%.
 
 Caveats: the Qwen3.x thinking-token results use the final training checkpoint for every arm; the
 Qwen4 results use the checkpoint with the lowest held-out loss for every arm. The 9B, 27B and 80B
@@ -76,7 +81,7 @@ design; `v4_*_oc` is the "open channel" recipe; `ocl` is the original recipe wit
 connectors. `q4_*` and `q4c_*` are Qwen4.
 
 `tools/budget_table.py` prints the looped-vs-twin tables for the Qwen3.x runs;
-`tools/fig_article.py` and `tools/fig_xpost.py` regenerate the figures.
+`tools/fig_article*.py` and `tools/fig_xpost*.py` regenerate the figures.
 
 ## Attribution and licences
 
