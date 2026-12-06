@@ -139,3 +139,32 @@ ax.set_xticks([30, 100, 300, 1000, 3000, 10000]); ax.set_xticklabels(["30", "100
 ax.xaxis.grid(True, color=GRID, lw=1); ax.set_axisbelow(True)
 legend(fig, [("Qwen4-35B", ORANGE), ("Qwen3.6-35B", GREY)])
 fig.savefig("article/fig5_stock_medians.png", dpi=120, facecolor=BG); plt.close(fig)
+
+# ---------- 7. AIME 2024: generous limit vs a 4,096-token limit ----------
+fig = base("A tight token limit turns a 91% test into a coin flip",
+           "Contest math (AIME 2024, 30 problems), Qwen4-35B. Each dot is one full run; the line is the average of three.",
+           "\"Within 4,096 tokens\" counts only answers that were both correct and finished inside 4,096 tokens, recounted from the same three runs.\n"
+           "12–13 of the 30 problems need more than 4,096 tokens, for both models. Diamonds: a typical community report under this limit (40% and 60%, one run each).")
+legend(fig, [("Stock model", "#8f8d86"), ("Looped adapter, 3 passes", ORANGE)])
+R = {"No tight limit": {"Stock model": [27, 27, 28], "Looped adapter": [26, 27, 28]},
+     "Within 4,096 tokens": {"Stock model": [14, 17, 17], "Looped adapter": [15, 18, 18]}}
+for c, (name, arms) in enumerate(R.items()):
+    ax = fig.add_axes([0.1 + c * 0.45, 0.2, 0.36, 0.5]); clean(ax)
+    for k, ((arm, v), col) in enumerate(zip(arms.items(), ["#8f8d86", ORANGE])):
+        pct = [100 * x / 30 for x in v]; m = sum(pct) / 3
+        seen = {}
+        for y in pct:
+            j = seen.get(y, 0); seen[y] = j + 1
+            ax.plot(k + 0.06 * j, y, "o", ms=15, color=col, mec=BG, mew=2, zorder=3)
+        ax.plot([k - 0.28, k + 0.28], [m, m], color=col, lw=3, zorder=2)
+        ax.text(k + 0.32, m, f"{m:.0f}%", va="center", fontsize=19, fontweight="bold", color=INK)
+        if c == 1:
+            rep = [40, 60][k]
+            ax.plot(k - 0.38, rep, "D", ms=13, mfc=BG, mec=col, mew=2.5, zorder=3)
+            ax.text(k - 0.38, rep + (4.5 if k else -4.5), f"{rep}%", ha="center", va="bottom" if k else "top", fontsize=13, color=SEC)
+    ax.set_xlim(-0.7, 1.7); ax.set_ylim(25, 100); ax.set_xticks([0, 1]); ax.set_xticklabels(list(arms), fontsize=15, color=INK)
+    ax.set_yticks([40, 60, 80, 100]); ax.set_yticklabels(["40%", "60%", "80%", "100%"] if c == 0 else [], fontsize=13)
+    ax.yaxis.grid(True, color=GRID, lw=1); ax.set_axisbelow(True)
+    ax.set_title(name, loc="left", fontsize=19, fontweight="bold", color=INK, pad=12)
+    if c == 0: ax.set_ylabel("Problems solved", color=SEC, fontsize=13.5, labelpad=8)
+fig.savefig("article/fig7_token_limit.png", dpi=120, facecolor=BG); plt.close(fig)

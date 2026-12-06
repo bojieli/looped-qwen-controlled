@@ -90,6 +90,16 @@ On the coding test, the original Qwen4 averaged 61.1% and the looped adapter 60.
 
 The likely reason is chance. Run the very same unmodified model twice on these 60 coding problems, and between 6 and 12 of the results flip. One run on 60 problems cannot tell 48% from 67%. We sent our results to the author and have not yet had a reply. We will update this article if we do.
 
+## Why some people see 40% jump to 60%
+
+![The same runs scored with and without a 4,096-token limit](fig7_token_limit.png)
+
+A result that keeps circulating says a looped Qwen4 lifts a contest math score from 40% to 60%. Those numbers come from tests that stop the model after 4,096 tokens.
+
+That limit changes what the test measures. Qwen4 often needs more room than that on contest math: in our runs, 12 or 13 of the 30 problems took more than 4,096 tokens, for the original model and the looped one alike. Any answer cut off at the limit counts as wrong. So a model that scores 91% with room to finish scores about half that when it is cut short.
+
+We recounted our own three runs, crediting only answers that were correct and finished within 4,096 tokens. The original model scored 53% and the looped adapter 57%, a gap of one problem. The original model alone moved between 14 and 17 solved from run to run. With a tight limit and a single run, a swing from 40% to 60% is what chance looks like. Given room to finish, the two models score 91% and 90%.
+
 ## Other models
 
 We ran the same comparison on five more open models. The looped adapter added nothing on three of them, gave opposite results in different training runs on a fourth, and helped on one test but not another on the fifth. The benefit appears to belong to one model family, not to looping in general.
