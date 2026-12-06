@@ -1,0 +1,500 @@
+{"id": "gsm8k_test/0", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 20"}
+{"id": "gsm8k_test/1", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 3 bolts"}
+{"id": "gsm8k_test/2", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $120,000"}
+{"id": "gsm8k_test/3", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 540"}
+{"id": "gsm8k_test/4", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "To find out how many cups of feed Wendi needs to give her chickens in the final meal of the day, we first need to determine the total amount of feed the chickens consume in a day.\n\nEach chicken is fed 3 cups of"}
+{"id": "gsm8k_test/5", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break down the pricing:\n\n- **First glass**: $5  \n- **Second glass**: 60% of $5 = $3  \n- **Third glass**: $5  \n- **Fourth glass**: $3  \n-"}
+{"id": "gsm8k_test/6", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n- Seattle has **20** sheep.\n- Charleston has **4 times** as many as Seattle:  \n  $ 4 \\times 20 = 80 $ sheep.\n-"}
+{"id": "gsm8k_test/7", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 220 minutes"}
+{"id": "gsm8k_test/8", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 120 miles"}
+{"id": "gsm8k_test/9", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 460"}
+{"id": "gsm8k_test/10", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 300"}
+{"id": "gsm8k_test/11", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " 68*3 + 80*2 + 55*6 = 204 + 160 + 330 = 694\n\nThe total cost was $\\boxed{694"}
+{"id": "gsm8k_test/12", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 6"}
+{"id": "gsm8k_test/13", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let $ x $ be the total number of vacuum cleaners Melanie started with.\n\n1. She sold $ \\frac{1}{3}x $ at the green house.\n2. She sold 2 more at the red house.\n3."}
+{"id": "gsm8k_test/14", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 55%"}
+{"id": "gsm8k_test/15", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{100}$"}
+{"id": "gsm8k_test/16", "ok": true, "tokens": 25, "think_tokens": 0, "finish": "stop", "text": " The distance covered by each train is $80 + 150 = \\boxed{230}$ miles."}
+{"id": "gsm8k_test/17", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " 20 * 35 * 50 + 30 * 15 * 50 = 35000 + 22500 = 57500\n\n$$\n\\"}
+{"id": "gsm8k_test/18", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 6"}
+{"id": "gsm8k_test/19", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{6}$"}
+{"id": "gsm8k_test/20", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{16}$"}
+{"id": "gsm8k_test/21", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 12"}
+{"id": "gsm8k_test/22", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 7"}
+{"id": "gsm8k_test/23", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 8"}
+{"id": "gsm8k_test/24", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let the original price be $ x $.  \nAfter a 25% discount, the price becomes 75% of the original price:  \n$$\n0.75x = 19.50\n$$  \nS"}
+{"id": "gsm8k_test/25", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's calculate the total cost of the items Marie ordered, excluding the pizza boxes:\n\n- Chicken meal: $12  \n- 5 packs of milk: $5 \\times 3 = 15$  \n- 4 apples"}
+{"id": "gsm8k_test/26", "ok": true, "tokens": 39, "think_tokens": 0, "finish": "stop", "text": " 3*(16.50 + 22.50 + 42) = 3*81 = 243\n\n\\boxed{243}"}
+{"id": "gsm8k_test/27", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{16}$"}
+{"id": "gsm8k_test/28", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 25"}
+{"id": "gsm8k_test/29", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break down the problem step by step:\n\n- One pair of high heels costs **$33**.\n- The other pair costs **twice as much**, so that's **2 \u00d7 33 = $66**"}
+{"id": "gsm8k_test/30", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let Darrell's age be $7x$ and Allen's age be $11x$.  \nTheir total age is $7x + 11x = 162$.  \nSo, $18x = "}
+{"id": "gsm8k_test/31", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{90}$"}
+{"id": "gsm8k_test/32", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 35 hours"}
+{"id": "gsm8k_test/33", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let $ g $ be the number of gold coins and $ s $ be the number of silver coins.\n\nWe are given:\n1. $ g + s = 110 $\n2. $ g = s + 30 $\n\n"}
+{"id": "gsm8k_test/34", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's solve this step by step:\n\n1. Raymond has 40 jewels.\n2. Half of Raymond's jewels is $ \\frac{40}{2} = 20 $.\n3. Aaron has 5 more than"}
+{"id": "gsm8k_test/35", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 5.0"}
+{"id": "gsm8k_test/36", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{75}$"}
+{"id": "gsm8k_test/37", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 0"}
+{"id": "gsm8k_test/38", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n1. **Total distance per week**: 60 miles  \n2. **Number of days he runs**: 3 days  \n3. **Time on the first day**: 3 hours  \n"}
+{"id": "gsm8k_test/39", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n1. **Skip speed**: 3 mph  \n2. **Run speed**: Twice as fast as skip = $ 2 \\times 3 = 6 $ mph  \n3. **Walk"}
+{"id": "gsm8k_test/40", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 12"}
+{"id": "gsm8k_test/41", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " The gold javelin can be thrown **400 feet** without the gemstone and **1200 feet** with the gemstone. The dragon's flames reach **1000 feet**. So, Polly can stand"}
+{"id": "gsm8k_test/42", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 26"}
+{"id": "gsm8k_test/43", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 100"}
+{"id": "gsm8k_test/44", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 20"}
+{"id": "gsm8k_test/45", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 48"}
+{"id": "gsm8k_test/46", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 173"}
+{"id": "gsm8k_test/47", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break down the information step by step:\n\n1. **Blue ties:**\n   - Cost per blue tie = $40\n   - Total spent on blue ties = $200\n   - Number of blue ties ="}
+{"id": "gsm8k_test/48", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{8}$"}
+{"id": "gsm8k_test/49", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{30}$"}
+{"id": "gsm8k_test/50", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $70.00"}
+{"id": "gsm8k_test/51", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let $ d $ be the distance traveled.  \n Tom sails from 1 to 4 PM, which is 3 hours.  \n At 10 mph, the distance is:  \n $$ d = 10 \\times 3"}
+{"id": "gsm8k_test/52", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 15"}
+{"id": "gsm8k_test/53", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{240}$"}
+{"id": "gsm8k_test/54", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "The Doubtfire sisters adopted 7 kittens. Their mother says:\n\n- Patchy has had **3 times** the number of adopted kittens:  \n  $ 3 \\times 7 = 21 $\n\n- Trixie has"}
+{"id": "gsm8k_test/55", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 14"}
+{"id": "gsm8k_test/56", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's determine how many times Peter can go to the movies.\n\nEach time he goes to the movies, he spends:\n- $7 for a ticket\n- $7 for popcorn\n\nSo, the total cost per visit is:\n$$\n"}
+{"id": "gsm8k_test/57", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{82}$"}
+{"id": "gsm8k_test/58", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $52.00"}
+{"id": "gsm8k_test/59", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 187"}
+{"id": "gsm8k_test/60", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 12"}
+{"id": "gsm8k_test/61", "ok": true, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{1430}$"}
+{"id": "gsm8k_test/62", "ok": false, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{75000}$"}
+{"id": "gsm8k_test/63", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{1512}$"}
+{"id": "gsm8k_test/64", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 300 miles"}
+{"id": "gsm8k_test/65", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 20"}
+{"id": "gsm8k_test/66", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 40"}
+{"id": "gsm8k_test/67", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " 175 + (175 - 35) + 2 \u00d7 (175 - 35) = 175 + 140 + 280 = 595\n\n"}
+{"id": "gsm8k_test/68", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{10}$"}
+{"id": "gsm8k_test/69", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let $ x $ be the amount of money Bailey started with.\n\nShe receives $5 per week for 8 weeks, so she receives:\n$$\n5 \\times 8 = 40\n$$\n\nAt the end of 8"}
+{"id": "gsm8k_test/70", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 1575"}
+{"id": "gsm8k_test/71", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 60"}
+{"id": "gsm8k_test/72", "ok": true, "tokens": 33, "think_tokens": 0, "finish": "stop", "text": " 43*3 + 23*4 = 129 + 92 = 221\n\n$\\boxed{221}$"}
+{"id": "gsm8k_test/73", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{255}$"}
+{"id": "gsm8k_test/74", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{74}$"}
+{"id": "gsm8k_test/75", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{80}$"}
+{"id": "gsm8k_test/76", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 110"}
+{"id": "gsm8k_test/77", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 300"}
+{"id": "gsm8k_test/78", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{3}$"}
+{"id": "gsm8k_test/79", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "The original cost is $100. A 30% discount means John pays 70% of the original price.\n\n$$\n100 \\times 0.70 = 70\n$$\n\nThe grooming"}
+{"id": "gsm8k_test/80", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 16"}
+{"id": "gsm8k_test/81", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 17"}
+{"id": "gsm8k_test/82", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 643"}
+{"id": "gsm8k_test/83", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 600"}
+{"id": "gsm8k_test/84", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let $ w $ be the number of games they won and $ l $ be the number of games they lost.  \n We know:  \n $ w + l = 22 $  \n $ w = l + 8 $  \n\n Sub"}
+{"id": "gsm8k_test/85", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 44"}
+{"id": "gsm8k_test/86", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 14"}
+{"id": "gsm8k_test/87", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Her initial monthly salary is $600.  \n After 5 years, she gets a 10% raise on her initial salary:  \n 10% of $600 = $60.  \n So her new"}
+{"id": "gsm8k_test/88", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let $ h $ be the number of copies Harald sold. Then Marilyn sold $ 10h $ copies.\n\nTogether, they sold:\n$$\nh + 10h = 11h\n$$\n\nWe are told"}
+{"id": "gsm8k_test/89", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 32"}
+{"id": "gsm8k_test/90", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 225"}
+{"id": "gsm8k_test/91", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 20"}
+{"id": "gsm8k_test/92", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break down the relationships:\n\n- James is 10 years old.\n- James is 1 year younger than Corey \u2192 Corey is 11 years old.\n- Amy is 2 years younger than Corey \u2192 Amy is 9"}
+{"id": "gsm8k_test/93", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 40"}
+{"id": "gsm8k_test/94", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 180"}
+{"id": "gsm8k_test/95", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 40"}
+{"id": "gsm8k_test/96", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 3"}
+{"id": "gsm8k_test/97", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 16"}
+{"id": "gsm8k_test/98", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break down the problem step by step:\n\n- There were originally **30 cars** on the motorway.\n- **5 cars** took an exit and **did not** go through the traffic jam.\n- So, the number"}
+{"id": "gsm8k_test/99", "ok": true, "tokens": 46, "think_tokens": 0, "finish": "stop", "text": " 18 + (40 \u00d7 2) - 40 = 18 + 80 - 40 = 58\n\nMary will remain with $\\boxed{58}$ potted plants."}
+{"id": "gsm8k_test/100", "ok": false, "tokens": 33, "think_tokens": 0, "finish": "stop", "text": " 20 + 5 + 60 + 70 = 155\n\nThe doorbell made $\\boxed{155}$ rings."}
+{"id": "gsm8k_test/101", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " 10.25"}
+{"id": "gsm8k_test/102", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 5"}
+{"id": "gsm8k_test/103", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 140"}
+{"id": "gsm8k_test/104", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{500}$"}
+{"id": "gsm8k_test/105", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 20"}
+{"id": "gsm8k_test/106", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " 360 cubic inches"}
+{"id": "gsm8k_test/107", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 5"}
+{"id": "gsm8k_test/108", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let $ x $ be the number of cookies Henry baked last year.\n\nHe wanted to make twice as many, so he intended to bake $ 2x $ cookies.\n\nBut he actually baked 15 more than that, so he baked"}
+{"id": "gsm8k_test/109", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $28.00"}
+{"id": "gsm8k_test/110", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "To find the average number of fruit roll-ups eaten by Marcell and Beatrice, we first calculate the total number each ate:\n\n- **Beatrice's roll-up**: 2 roll-ups wide \u00d7 24 rolls long = 4"}
+{"id": "gsm8k_test/111", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{12.8}$"}
+{"id": "gsm8k_test/112", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 24"}
+{"id": "gsm8k_test/113", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 25"}
+{"id": "gsm8k_test/114", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break down the problem step by step.\n\n1. **Jamal's phone can hold 1800 photographs.**\n2. **Jamal's phone can hold 6 times more photographs than Brittany's phone.**\n\n  "}
+{"id": "gsm8k_test/115", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{130}$"}
+{"id": "gsm8k_test/116", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 70"}
+{"id": "gsm8k_test/117", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 360"}
+{"id": "gsm8k_test/118", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break it down step by step:\n\n1. On the first day, there were **2 containers**, each containing **5 vehicles**:\n   $$\n   2 \\times 5 = 10 \\text{ vehicles}\n"}
+{"id": "gsm8k_test/119", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n1. **Adrien's salary four years ago**: $40,000  \n2. **Adrien's salary now**:  \n   He earned 40% more than four"}
+{"id": "gsm8k_test/120", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 240"}
+{"id": "gsm8k_test/121", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 31"}
+{"id": "gsm8k_test/122", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break down Sadie's sleep schedule:\n\n- **Monday**: 8 hours\n- **Tuesday and Wednesday**: 2 hours less than Monday = 8 - 2 = 6 hours each\n- **Thursday to Sunday**:"}
+{"id": "gsm8k_test/123", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{55}$"}
+{"id": "gsm8k_test/124", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let $ x $ be the number of letters already stamped before Jennie began.  \n Jennie stamps $ \\frac{1}{3} $ of the 60 letters needing stamps, which is $ 20 $ letters.  \n"}
+{"id": "gsm8k_test/125", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's denote the number of spoons in the package that Julia bought as $ x $.\n\n- Julia bought a package of $ x $ spoons.\n- Her husband bought a package of 5 spoons.\n- So, initially,"}
+{"id": "gsm8k_test/126", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 80"}
+{"id": "gsm8k_test/127", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 120"}
+{"id": "gsm8k_test/128", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's calculate the total amount of money Dillon will spend step by step.\n\n1. **Cost of each pepper**:  \n   $15\n\n2. **Cost of each watermelon**:  \n   $3 \\times 15 ="}
+{"id": "gsm8k_test/129", "ok": false, "tokens": 20, "think_tokens": 0, "finish": "stop", "text": " The hospital makes a profit of $\\boxed{50000}$ dollars from these visits."}
+{"id": "gsm8k_test/130", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 30"}
+{"id": "gsm8k_test/131", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{1050}$"}
+{"id": "gsm8k_test/132", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 36"}
+{"id": "gsm8k_test/133", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 21"}
+{"id": "gsm8k_test/134", "ok": true, "tokens": 23, "think_tokens": 0, "finish": "stop", "text": " 4 * 15 * 12 = 720\n\n$\\boxed{720}$"}
+{"id": "gsm8k_test/135", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 55"}
+{"id": "gsm8k_test/136", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 18"}
+{"id": "gsm8k_test/137", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " 2 * 7.50 = 15.00  \n 2 * 1.50 = 3.00  \n 2 * 1.00 = 2.00  \n Total before"}
+{"id": "gsm8k_test/138", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{25}$"}
+{"id": "gsm8k_test/139", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 60"}
+{"id": "gsm8k_test/140", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 20%"}
+{"id": "gsm8k_test/141", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 400"}
+{"id": "gsm8k_test/142", "ok": true, "tokens": 15, "think_tokens": 0, "finish": "stop", "text": " Jordan would earn $\\boxed{140}$ dollars in one week."}
+{"id": "gsm8k_test/143", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down:\n\n- **Food items**: Milk, eggs, cups, roach traps (wait, roach traps are not food, so only milk, eggs, cups are food)\n  - Milk: $2\n "}
+{"id": "gsm8k_test/144", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 52"}
+{"id": "gsm8k_test/145", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 4000"}
+{"id": "gsm8k_test/146", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 2375"}
+{"id": "gsm8k_test/147", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 30"}
+{"id": "gsm8k_test/148", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 20"}
+{"id": "gsm8k_test/149", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 16"}
+{"id": "gsm8k_test/150", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{10}$"}
+{"id": "gsm8k_test/151", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 2.50"}
+{"id": "gsm8k_test/152", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 4.00"}
+{"id": "gsm8k_test/153", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's work backwards to find the original number of fries.\n\n1. **After the ants**: 5 fries were left.  \n   So before the ants, there were **5 + 1 = 6** fries.\n\n2. **"}
+{"id": "gsm8k_test/154", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 160"}
+{"id": "gsm8k_test/155", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 100 feet"}
+{"id": "gsm8k_test/156", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 1200"}
+{"id": "gsm8k_test/157", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{100}$"}
+{"id": "gsm8k_test/158", "ok": true, "tokens": 45, "think_tokens": 0, "finish": "stop", "text": " 4 * 1.5 + 2 * 4 + 20 = 6 + 8 + 20 = 34\n\nRaphael spent $\\boxed{34}$ dollars on everything."}
+{"id": "gsm8k_test/159", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 13"}
+{"id": "gsm8k_test/160", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 14 feet"}
+{"id": "gsm8k_test/161", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 33"}
+{"id": "gsm8k_test/162", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{72}$"}
+{"id": "gsm8k_test/163", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break down the information:\n\n- 5 red cars\n- 3 action figures\n- 1 doll\n\nGiven:\n- 1 red car costs **$4**\n- 1 action figure costs **$5**\n- The"}
+{"id": "gsm8k_test/164", "ok": false, "tokens": 26, "think_tokens": 0, "finish": "stop", "text": " Jackie will have **$170** more if she hires the accountant.\n\n$$\n\\boxed{170}\n$$"}
+{"id": "gsm8k_test/165", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " 1500 - (1090 + 157 + 74 + 102) = 1500 - 1423 = 77\n\nShe will have \u20ac7"}
+{"id": "gsm8k_test/166", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{5}$"}
+{"id": "gsm8k_test/167", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let Brooke's current age be $ x $.  \nThen Seth's current age is $ 2x $.\n\nIn 2 years, their ages will be:\n- Brooke: $ x + 2 $\n- Seth: $ 2x"}
+{"id": "gsm8k_test/168", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 18"}
+{"id": "gsm8k_test/169", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 130"}
+{"id": "gsm8k_test/170", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "The hat costs $25.  \nThe jacket costs $3 \\times 25 = 75$.  \nThe pants cost the average of the hat and jacket: $\\frac{25 + 75}{2} ="}
+{"id": "gsm8k_test/171", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 1160"}
+{"id": "gsm8k_test/172", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break down the information step by step:\n\n- **Sally Thirtytwo** is 8 years old.\n- **Sally Four** is the same age as Sally Thirtytwo, so **Sally Four is 8 years old"}
+{"id": "gsm8k_test/173", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 7200"}
+{"id": "gsm8k_test/174", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 95 minutes"}
+{"id": "gsm8k_test/175", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n1. **Cost per gallon**:\n   - Lemons: $3\n   - Sugar: $2\n   - Total cost per gallon = $3 + $2 = **$5"}
+{"id": "gsm8k_test/176", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 20"}
+{"id": "gsm8k_test/177", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's calculate step by step:\n\n1. **Salary**: $6000\n\n2. **Rent**: $ \\frac{1}{4} \\times 6000 = 1500 $\n\n3. **"}
+{"id": "gsm8k_test/178", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n- Bo has 40 crabs.\n- Monic has 4 fewer crabs than Bo:  \n  $ 40 - 4 = 36 $ crabs.\n-"}
+{"id": "gsm8k_test/179", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 130"}
+{"id": "gsm8k_test/180", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 20"}
+{"id": "gsm8k_test/181", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let the number of white carnations be $ x $.  \nThen the number of red roses is $ 4x $.  \nThe number of pink calla lilies is 200, and this is 5 times the number of"}
+{"id": "gsm8k_test/182", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 32"}
+{"id": "gsm8k_test/183", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{15}$"}
+{"id": "gsm8k_test/184", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 50%"}
+{"id": "gsm8k_test/185", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 30"}
+{"id": "gsm8k_test/186", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let $ r $ be the number of rats in each cage. Since there are 3 cages of rats, the total number of rats is $ 3r $.\n\nEach rat is given 6 pieces of straw, so the total number"}
+{"id": "gsm8k_test/187", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "The formula for compound interest is:\n\n$$\nA = P(1 + r)^t\n$$\n\nWhere:\n- $ P = 100 $ (principal)\n- $ r = 0.02 $ (monthly interest"}
+{"id": "gsm8k_test/188", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let the number of bags be $ x $.\n\n- Cost price per bag = $20\n- Transport cost per bag = $2\n- Total cost per bag = $20 + $2 = $22\n- Selling"}
+{"id": "gsm8k_test/189", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break down the problem step by step:\n\n1. **Cost of tickets**:  \n   They bought 3 tickets for $20.25.  \n   So, the total cost of tickets = **$20.2"}
+{"id": "gsm8k_test/190", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{360}$"}
+{"id": "gsm8k_test/191", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{3.5}$"}
+{"id": "gsm8k_test/192", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 100"}
+{"id": "gsm8k_test/193", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 12"}
+{"id": "gsm8k_test/194", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "gsm8k_test/195", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " 12.00"}
+{"id": "gsm8k_test/196", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 0"}
+{"id": "gsm8k_test/197", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 6277"}
+{"id": "gsm8k_test/198", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 160"}
+{"id": "gsm8k_test/199", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " 10000 cents"}
+{"id": "gsm8k_test/200", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 55 liters"}
+{"id": "gsm8k_test/201", "ok": false, "tokens": 10, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{105000}$"}
+{"id": "gsm8k_test/202", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 100"}
+{"id": "gsm8k_test/203", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 23"}
+{"id": "gsm8k_test/204", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 56"}
+{"id": "gsm8k_test/205", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 95"}
+{"id": "gsm8k_test/206", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{620}$"}
+{"id": "gsm8k_test/207", "ok": true, "tokens": 43, "think_tokens": 0, "finish": "stop", "text": " 25 * 40 + 80 * 20 = 1000 + 1600 = 2600 grams\n\n\\boxed{2600}"}
+{"id": "gsm8k_test/208", "ok": true, "tokens": 21, "think_tokens": 0, "finish": "stop", "text": " 4 + 12 + 60 = 76\n\n$\\boxed{76}$"}
+{"id": "gsm8k_test/209", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break down the problem step by step.\n\n### Step 1: Understand the quantities\n- **Twenty dozen cups** = 20 \u00d7 12 = **240 cups**\n- **Half a dozen plates** ="}
+{"id": "gsm8k_test/210", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n1. **Cost of items:**\n   - Jacket: $30\n   - 2 pairs of shoes: $20 \u00d7 2 = $40\n   - Total cost"}
+{"id": "gsm8k_test/211", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let $ r $ be the number of red chickens and $ w $ be the number of white chickens.  \nWe are given:  \n1. $ w = r + 2 $ (two more white chickens than red)  \n2."}
+{"id": "gsm8k_test/212", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 5.5 hours"}
+{"id": "gsm8k_test/213", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 350"}
+{"id": "gsm8k_test/214", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let the amount of water in the small pool now be $ x $ gallons.  \nThen the amount of water in the big pool now is $ 4x $ gallons.\n\nSince the pools are leaking at 4 gallons per minute, "}
+{"id": "gsm8k_test/215", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{44}$"}
+{"id": "gsm8k_test/216", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{180}$"}
+{"id": "gsm8k_test/217", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 15"}
+{"id": "gsm8k_test/218", "ok": false, "tokens": 17, "think_tokens": 0, "finish": "stop", "text": "The average age of the three in three years is $\\boxed{32}$."}
+{"id": "gsm8k_test/219", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " 251 - 68 - (68/2 + 10) - (68 + 17) = 251 - 68 - 44 - 85 = 5"}
+{"id": "gsm8k_test/220", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 70 minutes"}
+{"id": "gsm8k_test/221", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 90 liters."}
+{"id": "gsm8k_test/222", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 140"}
+{"id": "gsm8k_test/223", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " 20000"}
+{"id": "gsm8k_test/224", "ok": true, "tokens": 32, "think_tokens": 0, "finish": "stop", "text": " 30*3 + 18*5 = 90 + 90 = 180\n\n\\boxed{180}"}
+{"id": "gsm8k_test/225", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 9"}
+{"id": "gsm8k_test/226", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 44"}
+{"id": "gsm8k_test/227", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " $6.50 + $2.00 + $1.00 + $1.00 + $0.25 + $0.25 + $3.00 = $14.00"}
+{"id": "gsm8k_test/228", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 3"}
+{"id": "gsm8k_test/229", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 15"}
+{"id": "gsm8k_test/230", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " 276000"}
+{"id": "gsm8k_test/231", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 30"}
+{"id": "gsm8k_test/232", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 75"}
+{"id": "gsm8k_test/233", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 12"}
+{"id": "gsm8k_test/234", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n1. **Steve's daily consumption**: 6 tomatoes per day.\n2. **His girlfriend's daily consumption**: Since Steve eats twice as much as his girlfriend, she eats $ \\frac{"}
+{"id": "gsm8k_test/235", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{10}$"}
+{"id": "gsm8k_test/236", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 31"}
+{"id": "gsm8k_test/237", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 90"}
+{"id": "gsm8k_test/238", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 66"}
+{"id": "gsm8k_test/239", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's calculate step by step:\n\n1. **Total students**: 1000  \n2. **Students who went out through exit A**:  \n   $ 30\\% \\text{ of } 1000"}
+{"id": "gsm8k_test/240", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 18"}
+{"id": "gsm8k_test/241", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 6"}
+{"id": "gsm8k_test/242", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "gsm8k_test/243", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 600"}
+{"id": "gsm8k_test/244", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 17"}
+{"id": "gsm8k_test/245", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let the number of fish in each aquarium be $ x $.\n\nThe difference between the number of snails in the two aquariums is:\n$$\n32 - 4 = 28\n$$\n\nAccording to the problem, this"}
+{"id": "gsm8k_test/246", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{2700}$"}
+{"id": "gsm8k_test/247", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 20"}
+{"id": "gsm8k_test/248", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 300"}
+{"id": "gsm8k_test/249", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 1200"}
+{"id": "gsm8k_test/250", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{13}$"}
+{"id": "gsm8k_test/251", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 70"}
+{"id": "gsm8k_test/252", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 60"}
+{"id": "gsm8k_test/253", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 18"}
+{"id": "gsm8k_test/254", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 156"}
+{"id": "gsm8k_test/255", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 24"}
+{"id": "gsm8k_test/256", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{60}$"}
+{"id": "gsm8k_test/257", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " 64,000 pounds"}
+{"id": "gsm8k_test/258", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 6.00"}
+{"id": "gsm8k_test/259", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 156"}
+{"id": "gsm8k_test/260", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 18"}
+{"id": "gsm8k_test/261", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{62}$"}
+{"id": "gsm8k_test/262", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 270"}
+{"id": "gsm8k_test/263", "ok": false, "tokens": 29, "think_tokens": 0, "finish": "stop", "text": " Harry has 25 trees, Ferdinand has 3 trees.  \n$$\n25 - 3 = \\boxed{22}\n$$"}
+{"id": "gsm8k_test/264", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 275"}
+{"id": "gsm8k_test/265", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " The total price of the house is $350,000 + 5% of $350,000 + 12% of $350,000 = $350,"}
+{"id": "gsm8k_test/266", "ok": false, "tokens": 10, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{120000}$"}
+{"id": "gsm8k_test/267", "ok": false, "tokens": 22, "think_tokens": 0, "finish": "stop", "text": " 20 + 28 + 23 = 71\n\n\\boxed{71}"}
+{"id": "gsm8k_test/268", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 700"}
+{"id": "gsm8k_test/269", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{4}$"}
+{"id": "gsm8k_test/270", "ok": true, "tokens": 27, "think_tokens": 0, "finish": "stop", "text": " 300 + 312 + 150 = 762\n\n$\\boxed{762}$"}
+{"id": "gsm8k_test/271", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 16"}
+{"id": "gsm8k_test/272", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $5.00"}
+{"id": "gsm8k_test/273", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 210"}
+{"id": "gsm8k_test/274", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "The total cost is calculated as follows:\n\n- Cost of tomato seeds: $ 20 \\times 40 = 800 $\n- Cost of celery seeds: $ 80 \\times 30 = 24"}
+{"id": "gsm8k_test/275", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 108"}
+{"id": "gsm8k_test/276", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{10}$"}
+{"id": "gsm8k_test/277", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 3.5 hours"}
+{"id": "gsm8k_test/278", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{40}$"}
+{"id": "gsm8k_test/279", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let Sam's current age be $ x $.  \nThen Ruby's current age is $ 6x $.\n\nIn 9 years:\n- Sam will be $ x + 9 $\n- Ruby will be $ 6x + 9"}
+{"id": "gsm8k_test/280", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 7.50"}
+{"id": "gsm8k_test/281", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 2800"}
+{"id": "gsm8k_test/282", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 120"}
+{"id": "gsm8k_test/283", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 12"}
+{"id": "gsm8k_test/284", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{240}$"}
+{"id": "gsm8k_test/285", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 27"}
+{"id": "gsm8k_test/286", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 15"}
+{"id": "gsm8k_test/287", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{4}$"}
+{"id": "gsm8k_test/288", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{5}$"}
+{"id": "gsm8k_test/289", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 16 hours"}
+{"id": "gsm8k_test/290", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 330"}
+{"id": "gsm8k_test/291", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{3}$"}
+{"id": "gsm8k_test/292", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{15}$"}
+{"id": "gsm8k_test/293", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Mike has 21 points.  \n Jim has 21 - 3 = 18 points.  \n Tony has 2 \u00d7 21 = 42 points.  \n\nIn the fourth round, only Tony has over "}
+{"id": "gsm8k_test/294", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "gsm8k_test/295", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{430}$"}
+{"id": "gsm8k_test/296", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 35 weeks"}
+{"id": "gsm8k_test/297", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 57"}
+{"id": "gsm8k_test/298", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{1100}$"}
+{"id": "gsm8k_test/299", "ok": false, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{18300}$"}
+{"id": "gsm8k_test/300", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 78"}
+{"id": "gsm8k_test/301", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{16}"}
+{"id": "gsm8k_test/302", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 15"}
+{"id": "gsm8k_test/303", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break down the information step by step:\n\n- Total books: 250\n- Books sold this year: 45\n- Books unsold: 50\n- Books sold in the first year: twice as"}
+{"id": "gsm8k_test/304", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Watson works 10 hours/day \u00d7 5 days/week = 50 hours/week.  \n He earns $10/hour \u00d7 50 hours = $500 per week.  \n He also gets a $"}
+{"id": "gsm8k_test/305", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 4"}
+{"id": "gsm8k_test/306", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "gsm8k_test/307", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 16"}
+{"id": "gsm8k_test/308", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{13}$"}
+{"id": "gsm8k_test/309", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 8"}
+{"id": "gsm8k_test/310", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break down the problem step by step:\n\n1. **Cost of 6 business suits**:  \n   $ 6 \\times 100 = 600 $\n\n2. **Cost of 3 suitcases**:  \n"}
+{"id": "gsm8k_test/311", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 55"}
+{"id": "gsm8k_test/312", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 32"}
+{"id": "gsm8k_test/313", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break down the information step by step:\n\n- **Cera's current age** = 46 years.\n- **Six years ago**, Cera was:  \n  $ 46 - 6 = 40 $"}
+{"id": "gsm8k_test/314", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let $ d $ represent the number of players on the defense.\n\n- Offense: $ 2d $\n- Special teams: $ \\frac{1}{2}d $\n\nTotal players:  \n$$\nd + 2d +"}
+{"id": "gsm8k_test/315", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 22"}
+{"id": "gsm8k_test/316", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 200 kg"}
+{"id": "gsm8k_test/317", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 120"}
+{"id": "gsm8k_test/318", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 120"}
+{"id": "gsm8k_test/319", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{15}$"}
+{"id": "gsm8k_test/320", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 11"}
+{"id": "gsm8k_test/321", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $1.50"}
+{"id": "gsm8k_test/322", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n1. **Jam's pencils:**\n   - 3 boxes of pencils\n   - 2 loose pencils\n   - Total: 26 pencils\n\n   So, the number of pencils"}
+{"id": "gsm8k_test/323", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 120"}
+{"id": "gsm8k_test/324", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "gsm8k_test/325", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n1. **Total employees**: 100  \n2. **Junior programmers**: $ \\frac{2}{5} \\times 100 = 40 $  \n3."}
+{"id": "gsm8k_test/326", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let the number of people who got on the bus at the terminal be $ x $.\n\n- At the first stop, 5 more people got in: $ x + 5 $\n- At the second stop, 7 people got down"}
+{"id": "gsm8k_test/327", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 25"}
+{"id": "gsm8k_test/328", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 1 hour"}
+{"id": "gsm8k_test/329", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 14"}
+{"id": "gsm8k_test/330", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break down the problem step by step:\n\n1. **Rewards from previous purchase:**\n   - The customer spent $80 on their last trip.\n   - For every $20 spent, they get $1 in rewards"}
+{"id": "gsm8k_test/331", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{1000}$"}
+{"id": "gsm8k_test/332", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 44"}
+{"id": "gsm8k_test/333", "ok": false, "tokens": 16, "think_tokens": 0, "finish": "stop", "text": "The cost difference between the two offers is $\\boxed{200}$."}
+{"id": "gsm8k_test/334", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 6"}
+{"id": "gsm8k_test/335", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 240 ounces"}
+{"id": "gsm8k_test/336", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{9}$"}
+{"id": "gsm8k_test/337", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Luke ate 2 hot dogs.  \n Thomas ate 3 times more than Luke: $ 3 \\times 2 = 6 $ hot dogs.  \n John ate half the amount Thomas ate: $ \\frac{6}{2}"}
+{"id": "gsm8k_test/338", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let the number of students in each of the two equal groups be $ x $.  \nThen the number of students in the smallest group is $ x - 10 $.\n\nThe total number of students is 200, so we"}
+{"id": "gsm8k_test/339", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's solve this step by step.\n\nLet the number of cows be $ x $.  \nThen the number of chickens is $ 2x $ (since there are twice as many chickens as cows).\n\nTotal number of animals:\n$$\nx"}
+{"id": "gsm8k_test/340", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 3"}
+{"id": "gsm8k_test/341", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 200"}
+{"id": "gsm8k_test/342", "ok": true, "tokens": 22, "think_tokens": 0, "finish": "stop", "text": " 24 + 48 + 15 = 87\n\n$\\boxed{87}$"}
+{"id": "gsm8k_test/343", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " 180,000"}
+{"id": "gsm8k_test/344", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 2 dollars"}
+{"id": "gsm8k_test/345", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 230"}
+{"id": "gsm8k_test/346", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 13"}
+{"id": "gsm8k_test/347", "ok": true, "tokens": 30, "think_tokens": 0, "finish": "stop", "text": " 2 * 30 * (1 - 0.40) = 36\n\n$$\n\\boxed{36}\n$$"}
+{"id": "gsm8k_test/348", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 120%"}
+{"id": "gsm8k_test/349", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 1200"}
+{"id": "gsm8k_test/350", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 10.5"}
+{"id": "gsm8k_test/351", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 50"}
+{"id": "gsm8k_test/352", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's work through the problem step by step:\n\n1. Andrea started with **$36**.\n2. She **spent $11** on a sweater.\n3. She **gave her brother $4**.\n4."}
+{"id": "gsm8k_test/353", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 20 hours"}
+{"id": "gsm8k_test/354", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 150"}
+{"id": "gsm8k_test/355", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " The shortest tree is 6 feet.  \n The second tree is 5 feet more than the shortest: $6 + 5 = 11$ feet.  \n The combined height of the two shorter trees is $6 + 1"}
+{"id": "gsm8k_test/356", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 15"}
+{"id": "gsm8k_test/357", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break down the costs:\n\n- **Mini-golf (1 round):** $5\n- **Arcade tokens:** $5\n- **Go-karts (2 rides):** $10 \u00d7 2 = $2"}
+{"id": "gsm8k_test/358", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " 10 dollars\n\n**Step-by-step explanation:**\n\n- Marisa gets **$5** per day.\n- She buys **4 lollipops** at **25 cents** each:  \n  $ 4 \\times"}
+{"id": "gsm8k_test/359", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 5"}
+{"id": "gsm8k_test/360", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let the son's age be $ x $.\n\nCarver is 45, and this is 5 years less than twice his son's age:\n\n$$\n45 = 2x - 5\n$$\n\nAdd 5"}
+{"id": "gsm8k_test/361", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 120"}
+{"id": "gsm8k_test/362", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 22"}
+{"id": "gsm8k_test/363", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{6.5}$"}
+{"id": "gsm8k_test/364", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 53"}
+{"id": "gsm8k_test/365", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 18"}
+{"id": "gsm8k_test/366", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{9}$"}
+{"id": "gsm8k_test/367", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "gsm8k_test/368", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let $ x $ be the number of points Erin had before scoring 14 more.\n\nAfter scoring 14 points, Erin's total is $ x + 14 $.\n\nSara has 8 points, and Erin now has"}
+{"id": "gsm8k_test/369", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{1140}$"}
+{"id": "gsm8k_test/370", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let me break it down:\n\n- The market price of the hand-painted wallpaper is **$400**.\n- A DIY (do-it-yourself) approach saves **20%** after considering the materials cost.\n\nSo,"}
+{"id": "gsm8k_test/371", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 50"}
+{"id": "gsm8k_test/372", "ok": true, "tokens": 20, "think_tokens": 0, "finish": "stop", "text": " 1 + 2 + 2 = 5\n\n$$\n\\boxed{5}\n$$"}
+{"id": "gsm8k_test/373", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "The question is a bit ambiguous because it mentions \"pieces of equipment worth 40% of the total number were faulty,\" but the total value of the equipment is given as $400,000. It's unclear whether"}
+{"id": "gsm8k_test/374", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 45 kg"}
+{"id": "gsm8k_test/375", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 48"}
+{"id": "gsm8k_test/376", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "gsm8k_test/377", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break down the problem step by step.\n\n- Lucy sells apples at **$4 per piece**.\n- She got **$56** from selling the apples picked on **Monday**.\n- So, the number of apples she"}
+{"id": "gsm8k_test/378", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 5"}
+{"id": "gsm8k_test/379", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 21"}
+{"id": "gsm8k_test/380", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{760}$"}
+{"id": "gsm8k_test/381", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 82"}
+{"id": "gsm8k_test/382", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 270"}
+{"id": "gsm8k_test/383", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " To determine Millie's profit per hour, we need to follow these steps:\n\n1. **Total cost of supplies**: $18  \n2. **Total number of cups of lemonade**:  \n   - 3 pitchers \u00d7 1"}
+{"id": "gsm8k_test/384", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let the total amount of land Mr. Ruther had at first be $ x $ hectares.\n\nHe sold $ \\frac{3}{5} $ of his land, so he had $ \\frac{2}{5} $ of his"}
+{"id": "gsm8k_test/385", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 28"}
+{"id": "gsm8k_test/386", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{80.8}$"}
+{"id": "gsm8k_test/387", "ok": true, "tokens": 33, "think_tokens": 0, "finish": "stop", "text": " 6*2 + 8*3 = 12 + 24 = 36\n\nThe total cost is $\\boxed{36}$."}
+{"id": "gsm8k_test/388", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 88"}
+{"id": "gsm8k_test/389", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{12}$"}
+{"id": "gsm8k_test/390", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{12}$"}
+{"id": "gsm8k_test/391", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{15}$"}
+{"id": "gsm8k_test/392", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " $36"}
+{"id": "gsm8k_test/393", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 25%"}
+{"id": "gsm8k_test/394", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let the number of books in the shelving system be $ x $.\n\nWendy wants to place **20 more than double** the number of books:\n$$\n2x + 20\n$$\n\nSo, the number"}
+{"id": "gsm8k_test/395", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 33"}
+{"id": "gsm8k_test/396", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 5"}
+{"id": "gsm8k_test/397", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{25}$"}
+{"id": "gsm8k_test/398", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 150"}
+{"id": "gsm8k_test/399", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 37"}
+{"id": "gsm8k_test/400", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 48"}
+{"id": "gsm8k_test/401", "ok": false, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{62400}$"}
+{"id": "gsm8k_test/402", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{4}$"}
+{"id": "gsm8k_test/403", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 1350"}
+{"id": "gsm8k_test/404", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{22}$"}
+{"id": "gsm8k_test/405", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{50}$"}
+{"id": "gsm8k_test/406", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n1. **Initial number of cannolis**: 40  \n2. **Corn is twice the number of cannolis**:  \n   $ 2 \\times 40 = 80"}
+{"id": "gsm8k_test/407", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " 3,000"}
+{"id": "gsm8k_test/408", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "gsm8k_test/409", "ok": false, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{54000}$"}
+{"id": "gsm8k_test/410", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $4.50"}
+{"id": "gsm8k_test/411", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 1120"}
+{"id": "gsm8k_test/412", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 60 dozens"}
+{"id": "gsm8k_test/413", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 0"}
+{"id": "gsm8k_test/414", "ok": true, "tokens": 32, "think_tokens": 0, "finish": "stop", "text": " 4 * 20 * 0.7 = 56\n\nThe total cost of the discounted blouses is $\\boxed{56}$."}
+{"id": "gsm8k_test/415", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's define the variables:\n\n- Let $ x $ be the number of apples Joanne gathered from the **average trees**.\n- Joanne gathers 30 apples from the **tallest trees**.\n- Joanne gathers $ \\"}
+{"id": "gsm8k_test/416", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let $ c $ be the number of camels and $ d $ be the number of dromedaries.\n\nWe are given:\n- Total number of heads: $ c + d = 180 $\n- Total number of bumps"}
+{"id": "gsm8k_test/417", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{3400}$"}
+{"id": "gsm8k_test/418", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 40"}
+{"id": "gsm8k_test/419", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " 1,000 feet"}
+{"id": "gsm8k_test/420", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $13000"}
+{"id": "gsm8k_test/421", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 20"}
+{"id": "gsm8k_test/422", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " 2 years = 24 months  \nFirst 6 months: 6 \u00d7 $8 = $48  \nNext 8 months: 8 \u00d7 $12 = $96  \nRemaining 10 months: 1"}
+{"id": "gsm8k_test/423", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 6"}
+{"id": "gsm8k_test/424", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 450"}
+{"id": "gsm8k_test/425", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 120"}
+{"id": "gsm8k_test/426", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " The soup cost 25% more than the bagel, so:  \n 25% of $4 = $1  \n So the soup cost $4 + $1 = $5  \n\n The cake is half the price of the"}
+{"id": "gsm8k_test/427", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let $ x $ be the total number of cards Kenny started with.\n\nHe keeps $ \\frac{1}{3}x $ cards, so he sells $ \\frac{2}{3}x $ cards.\n\nHe sells each card for"}
+{"id": "gsm8k_test/428", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 12"}
+{"id": "gsm8k_test/429", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 13"}
+{"id": "gsm8k_test/430", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{132}$"}
+{"id": "gsm8k_test/431", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " The total cost of the items is $6 + $11 + $2 = $19.  \n Dora has $2 + $16 = $18.  \n She needs $19 - $18 = $"}
+{"id": "gsm8k_test/432", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 12"}
+{"id": "gsm8k_test/433", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " 15 gallons \u00f7 5 containers = 3 gallons per container  \n 3 gallons \u00d7 1/4 = 0.75 gallons  \n 0.75 gallons \u00d7 8 pints/gallon = 6"}
+{"id": "gsm8k_test/434", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's solve this step by step.\n\nGeorge spent $5 and had 1% of his money left.  \nSo, he spent 99% of $5.\n\n$$\n0.99 \\times 5 = 4"}
+{"id": "gsm8k_test/435", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 5"}
+{"id": "gsm8k_test/436", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 15 ounces"}
+{"id": "gsm8k_test/437", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{5}$"}
+{"id": "gsm8k_test/438", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{2}$"}
+{"id": "gsm8k_test/439", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{11}$"}
+{"id": "gsm8k_test/440", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 78 feet"}
+{"id": "gsm8k_test/441", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's calculate the total number of beads each sister has.\n\n**Elizabeth:**\n- 1 pack of red beads = 20 beads\n- 2 packs of clear beads = 2 \u00d7 20 = 40 beads"}
+{"id": "gsm8k_test/442", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 55 degrees."}
+{"id": "gsm8k_test/443", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 45 minutes"}
+{"id": "gsm8k_test/444", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " 112.5"}
+{"id": "gsm8k_test/445", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "First, calculate the distance the horse runs:\n\n$$\n\\text{Distance} = \\text{Speed} \\times \\text{Time} = 32 \\, \\text{MPH} \\times 0.5 \\"}
+{"id": "gsm8k_test/446", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "gsm8k_test/447", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Joey has 214 + 26 = 240 points.  \n Marcy has 225 + 10 = 235 points.  \n Joey is winning by 240 - 2"}
+{"id": "gsm8k_test/448", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 233"}
+{"id": "gsm8k_test/449", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 128"}
+{"id": "gsm8k_test/450", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{5}$"}
+{"id": "gsm8k_test/451", "ok": false, "tokens": 27, "think_tokens": 0, "finish": "stop", "text": " 170 * 20 = 3400. The answer is $\\boxed{3400}$."}
+{"id": "gsm8k_test/452", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{40}$"}
+{"id": "gsm8k_test/453", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " 16000"}
+{"id": "gsm8k_test/454", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 240"}
+{"id": "gsm8k_test/455", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{480}$"}
+{"id": "gsm8k_test/456", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break it down step by step:\n\n1. **Red cards**: 15  \n2. **Green cards**: 60% more than red cards  \n   $$\n   15 + 0.6 \\times"}
+{"id": "gsm8k_test/457", "ok": true, "tokens": 22, "think_tokens": 0, "finish": "stop", "text": " 50 + 25 - 30 = 45\n\n$\\boxed{45}$"}
+{"id": "gsm8k_test/458", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " 33.3%"}
+{"id": "gsm8k_test/459", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{10}$"}
+{"id": "gsm8k_test/460", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 210 cents"}
+{"id": "gsm8k_test/461", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 14"}
+{"id": "gsm8k_test/462", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 121"}
+{"id": "gsm8k_test/463", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 18"}
+{"id": "gsm8k_test/464", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 2nd place"}
+{"id": "gsm8k_test/465", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 25 students"}
+{"id": "gsm8k_test/466", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{1.50}$"}
+{"id": "gsm8k_test/467", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let's break it down step by step:\n\n- Each room has **2 sheets**.\n- Each room has **1 comforter**.\n- Each room has **twice as many pillow cases as sheets**: $2 \\times 2"}
+{"id": "gsm8k_test/468", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " 200 + (5\u00d72) + (15\u00d72) + (30\u00d72) - 180 = 200 + 10 + 30 + 60 - "}
+{"id": "gsm8k_test/469", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 4"}
+{"id": "gsm8k_test/470", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break it down step by step:\n\n1. **Price of the pen**: $2  \n2. **Price of the paper**: $1 less than three times the price of the pen  \n   - Three times the price of the"}
+{"id": "gsm8k_test/471", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{160}$"}
+{"id": "gsm8k_test/472", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let $ c $ be the number of carrot sticks Matt eats. According to the problem:\n\n$$\n\\text{Number of cookies} = \\frac{1}{2}c + 2\n$$\n\nMatt wants to eat 5"}
+{"id": "gsm8k_test/473", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 2%"}
+{"id": "gsm8k_test/474", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let the total number of students be $ x $.\n\nThree-fourths of the students have a desktop computer, so one-fourth do not.\n\n$$\n\\frac{1}{4}x = 20\n$$\n\nMultiply both"}
+{"id": "gsm8k_test/475", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{10}$"}
+{"id": "gsm8k_test/476", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{5}$"}
+{"id": "gsm8k_test/477", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 26"}
+{"id": "gsm8k_test/478", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 600"}
+{"id": "gsm8k_test/479", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "The hotel cost is 20% more than $1500 per day, so:\n\n$$\n1500 \\times 1.20 = 1800 \\text{ per day}\n$$\n\nFor"}
+{"id": "gsm8k_test/480", "ok": true, "tokens": 33, "think_tokens": 0, "finish": "stop", "text": " Jasper has 2 tubes of blue paint and 9 tubes of yellow paint.  \n Total tubes = 2 + 9 = $\\boxed{11}$."}
+{"id": "gsm8k_test/481", "ok": true, "tokens": 22, "think_tokens": 0, "finish": "stop", "text": " 48 + 36 = 84 grains\n\n$$\n\\boxed{84}\n$$"}
+{"id": "gsm8k_test/482", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " $26"}
+{"id": "gsm8k_test/483", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Gabriel has 20 songs, so he can add $100 - 20 = 80$ songs.  \n Luri has $3 \\times 20 = 60$ songs, so she can add"}
+{"id": "gsm8k_test/484", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{240}$"}
+{"id": "gsm8k_test/485", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let the cost of the shoes be $80.  \nThe cost of the handbag is $3 \\times 80 - 20 = 240 - 20 = 220$.\n\n$$\n"}
+{"id": "gsm8k_test/486", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 10 hours"}
+{"id": "gsm8k_test/487", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{8}$"}
+{"id": "gsm8k_test/488", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 9"}
+{"id": "gsm8k_test/489", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " $$\\boxed{-9}$$"}
+{"id": "gsm8k_test/490", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{4}$"}
+{"id": "gsm8k_test/491", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 16"}
+{"id": "gsm8k_test/492", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 32"}
+{"id": "gsm8k_test/493", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 100"}
+{"id": "gsm8k_test/494", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " 17.5 feet"}
+{"id": "gsm8k_test/495", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 200"}
+{"id": "gsm8k_test/496", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": " Let's break down the problem step by step.\n\n1. **Brett's current age**: 14 years old.\n2. **In four years**, Brett will be:  \n   $ 14 + 4 = 1"}
+{"id": "gsm8k_test/497", "ok": true, "tokens": 30, "think_tokens": 0, "finish": "stop", "text": " 14 * (6 + 2) = 14 * 8 = 112\n\n\\boxed{112}"}
+{"id": "gsm8k_test/498", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " $\\boxed{30}$"}
+{"id": "gsm8k_test/499", "ok": false, "tokens": 48, "think_tokens": 0, "finish": "length", "text": "Let $ x $ be the number of guests.\n\n**First venue cost:**  \n$ 200 + 5x $ (flat fee + $5 per guest for food)\n\n**Second venue cost:**  \n$ 25x"}

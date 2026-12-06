@@ -1,0 +1,14 @@
+{
+ "arm": "oc_s0_T3",
+ "bench": "math500",
+ "n": 150,
+ "acc": 0.9133333333333333,
+ "mean_tokens": 821.5933333333334,
+ "mean_think_tokens": 511.05333333333334,
+ "capped": 0,
+ "no_answer": 0,
+ "agg_tok_s": 651.2306128063939,
+ "wall_s": 189.2401824737899,
+ "temperature": 0.0,
+ "seed": null
+}

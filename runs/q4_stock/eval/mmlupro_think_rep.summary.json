@@ -1,0 +1,14 @@
+{
+ "arm": "stock",
+ "bench": "mmlupro",
+ "n": 150,
+ "acc": 0.8733333333333333,
+ "mean_tokens": 1189.6133333333332,
+ "mean_think_tokens": 936.9466666666667,
+ "capped": 1,
+ "no_answer": 0,
+ "agg_tok_s": 1429.3274894352708,
+ "wall_s": 124.84332759212703,
+ "temperature": 0.0,
+ "seed": null
+}

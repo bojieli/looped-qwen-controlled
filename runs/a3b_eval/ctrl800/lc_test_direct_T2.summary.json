@@ -1,0 +1,12 @@
+{
+ "bench": "lc_test",
+ "mode": "direct",
+ "T": 2,
+ "n": 150,
+ "acc": 0.44,
+ "correct": 66,
+ "mean_tokens": 1419.1533333333334,
+ "capped": 56,
+ "checkpoint": "runs/a3b_ctrl/ckpt_800.safetensors",
+ "loop_cd_omega": 0.0
+}

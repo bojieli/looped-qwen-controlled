@@ -1,0 +1,14 @@
+{
+ "arm": "ctrl240_s0",
+ "bench": "mmlupro",
+ "n": 150,
+ "acc": 0.84,
+ "mean_tokens": 1341.4066666666668,
+ "mean_think_tokens": 1080.1533333333334,
+ "capped": 2,
+ "no_answer": 0,
+ "agg_tok_s": 1452.9991344888342,
+ "wall_s": 138.47977966675535,
+ "temperature": 0.0,
+ "seed": null
+}

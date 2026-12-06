@@ -1,0 +1,12 @@
+{
+ "bench": "gsm8k_test",
+ "mode": "think",
+ "T": 2,
+ "n": 150,
+ "acc": 0.8466666666666667,
+ "correct": 127,
+ "mean_tokens": 449.22,
+ "capped": 0,
+ "checkpoint": "runs/v3_a3b_loop_s4/s1b/ckpt_600.safetensors",
+ "loop_cd_omega": 0.0
+}

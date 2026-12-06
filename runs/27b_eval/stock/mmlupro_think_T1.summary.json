@@ -1,0 +1,12 @@
+{
+ "bench": "mmlupro",
+ "mode": "think",
+ "T": 1,
+ "n": 100,
+ "acc": 0.77,
+ "correct": 77,
+ "mean_tokens": 2533.58,
+ "capped": 16,
+ "checkpoint": null,
+ "loop_cd_omega": 0.0
+}

@@ -1,0 +1,15 @@
+{
+  "arm": "stock",
+  "suite": "math500",
+  "T": 1,
+  "control_t1": true,
+  "omega": 0.0,
+  "n": 150,
+  "passed": 140,
+  "acc_pct": 93.33,
+  "mean_tokens": 811.2,
+  "total_tokens": 121677,
+  "wall_sec": 91.09,
+  "tok_per_sec": 1335.8,
+  "trunc_pct": 0.0
+}

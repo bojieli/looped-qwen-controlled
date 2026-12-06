@@ -1,0 +1,12 @@
+{
+ "bench": "gsm8k_test",
+ "mode": "bare",
+ "T": 1,
+ "n": 500,
+ "acc": 0.296,
+ "correct": 148,
+ "mean_tokens": 6.518,
+ "capped": 0,
+ "checkpoint": null,
+ "loop_cd_omega": 0.0
+}

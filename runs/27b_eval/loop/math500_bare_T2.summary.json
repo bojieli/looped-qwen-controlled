@@ -1,0 +1,12 @@
+{
+ "bench": "math500",
+ "mode": "bare",
+ "T": 2,
+ "n": 500,
+ "acc": 0.354,
+ "correct": 177,
+ "mean_tokens": 7.812,
+ "capped": 1,
+ "checkpoint": "models/Looped-Qwen3.8-27B-adapter/v3.1/ckpt_200.safetensors",
+ "loop_cd_omega": 0.0
+}

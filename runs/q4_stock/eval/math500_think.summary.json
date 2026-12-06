@@ -1,0 +1,14 @@
+{
+ "arm": "stock",
+ "bench": "math500",
+ "n": 150,
+ "acc": 0.9133333333333333,
+ "mean_tokens": 691.74,
+ "mean_think_tokens": 389.67333333333335,
+ "capped": 0,
+ "no_answer": 0,
+ "agg_tok_s": 2091.0719633450335,
+ "wall_s": 49.620960836764425,
+ "temperature": 0.0,
+ "seed": null
+}

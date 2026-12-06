@@ -1,0 +1,12 @@
+{
+ "bench": "humaneval",
+ "mode": "direct",
+ "T": 1,
+ "n": 164,
+ "acc": 0.8292682926829268,
+ "correct": 136,
+ "mean_tokens": 273.2682926829268,
+ "capped": 4,
+ "checkpoint": null,
+ "loop_cd_omega": 0.0
+}

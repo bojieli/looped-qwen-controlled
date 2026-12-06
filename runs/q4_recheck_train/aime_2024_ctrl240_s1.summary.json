@@ -1,0 +1,15 @@
+{
+  "arm": "ctrl240_s1",
+  "suite": "aime_2024",
+  "T": 1,
+  "control_t1": true,
+  "omega": 0.0,
+  "n": 30,
+  "passed": 25,
+  "acc_pct": 83.33,
+  "mean_tokens": 7569.9,
+  "total_tokens": 227096,
+  "wall_sec": 198.65,
+  "tok_per_sec": 1143.2,
+  "trunc_pct": 16.67
+}

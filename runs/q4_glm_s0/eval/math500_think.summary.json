@@ -1,0 +1,14 @@
+{
+ "arm": "glm_s0",
+ "bench": "math500",
+ "n": 150,
+ "acc": 0.92,
+ "mean_tokens": 755.0533333333333,
+ "mean_think_tokens": 451.42,
+ "capped": 0,
+ "no_answer": 0,
+ "agg_tok_s": 1181.2692321808331,
+ "wall_s": 95.87822734611109,
+ "temperature": 0.0,
+ "seed": null
+}

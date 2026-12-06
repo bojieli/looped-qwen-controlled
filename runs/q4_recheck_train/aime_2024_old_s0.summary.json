@@ -1,0 +1,15 @@
+{
+  "arm": "old_s0",
+  "suite": "aime_2024",
+  "T": 2,
+  "control_t1": false,
+  "omega": 0.0,
+  "n": 30,
+  "passed": 27,
+  "acc_pct": 90.0,
+  "mean_tokens": 6562.9,
+  "total_tokens": 196886,
+  "wall_sec": 286.67,
+  "tok_per_sec": 686.8,
+  "trunc_pct": 10.0
+}

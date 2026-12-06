@@ -1,0 +1,15 @@
+{
+  "arm": "old_s0",
+  "suite": "math500",
+  "T": 2,
+  "control_t1": false,
+  "omega": 0.0,
+  "n": 150,
+  "passed": 139,
+  "acc_pct": 92.67,
+  "mean_tokens": 565.0,
+  "total_tokens": 84750,
+  "wall_sec": 62.0,
+  "tok_per_sec": 1366.9,
+  "trunc_pct": 0.0
+}

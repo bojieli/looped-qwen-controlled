@@ -1,0 +1,12 @@
+{
+ "bench": "mmlupro",
+ "mode": "think",
+ "T": 3,
+ "n": 100,
+ "acc": 0.84,
+ "correct": 84,
+ "mean_tokens": 1493.5,
+ "capped": 4,
+ "checkpoint": "models/Looped-Qwen3.8-27B-adapter/v3.1/ckpt_200.safetensors",
+ "loop_cd_omega": 0.0
+}

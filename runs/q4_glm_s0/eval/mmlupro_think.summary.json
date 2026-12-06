@@ -1,0 +1,14 @@
+{
+ "arm": "glm_s0",
+ "bench": "mmlupro",
+ "n": 150,
+ "acc": 0.8466666666666667,
+ "mean_tokens": 1309.9866666666667,
+ "mean_think_tokens": 1052.58,
+ "capped": 4,
+ "no_answer": 0,
+ "agg_tok_s": 972.6543360534355,
+ "wall_s": 202.02243769075722,
+ "temperature": 0.0,
+ "seed": null
+}

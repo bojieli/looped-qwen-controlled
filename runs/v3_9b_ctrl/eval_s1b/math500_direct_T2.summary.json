@@ -1,0 +1,12 @@
+{
+ "bench": "math500",
+ "mode": "direct",
+ "T": 2,
+ "n": 200,
+ "acc": 0.835,
+ "correct": 167,
+ "mean_tokens": 935.56,
+ "capped": 30,
+ "checkpoint": "runs/v3_9b_ctrl/s1b/ckpt_600.safetensors",
+ "loop_cd_omega": 0.0
+}

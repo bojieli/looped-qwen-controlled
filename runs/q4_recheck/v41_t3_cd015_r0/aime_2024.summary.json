@@ -1,0 +1,15 @@
+{
+  "arm": "v41_t3_cd015",
+  "suite": "aime_2024",
+  "T": 3,
+  "control_t1": false,
+  "omega": 0.15,
+  "n": 30,
+  "passed": 27,
+  "acc_pct": 90.0,
+  "mean_tokens": 7369.3,
+  "total_tokens": 221080,
+  "wall_sec": 366.56,
+  "tok_per_sec": 603.1,
+  "trunc_pct": 10.0
+}

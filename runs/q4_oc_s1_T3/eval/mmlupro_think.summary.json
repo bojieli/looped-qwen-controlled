@@ -1,0 +1,14 @@
+{
+ "arm": "oc_s1_T3",
+ "bench": "mmlupro",
+ "n": 150,
+ "acc": 0.8466666666666667,
+ "mean_tokens": 1383.8733333333332,
+ "mean_think_tokens": 1142.3266666666666,
+ "capped": 6,
+ "no_answer": 0,
+ "agg_tok_s": 766.0284393515093,
+ "wall_s": 270.9834117591381,
+ "temperature": 0.0,
+ "seed": null
+}

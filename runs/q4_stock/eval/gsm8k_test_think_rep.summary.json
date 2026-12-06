@@ -1,0 +1,14 @@
+{
+ "arm": "stock",
+ "bench": "gsm8k_test",
+ "n": 150,
+ "acc": 0.9533333333333334,
+ "mean_tokens": 236.04666666666665,
+ "mean_think_tokens": 99.58,
+ "capped": 0,
+ "no_answer": 0,
+ "agg_tok_s": 1301.487632631844,
+ "wall_s": 27.205022247042507,
+ "temperature": 0.0,
+ "seed": null
+}

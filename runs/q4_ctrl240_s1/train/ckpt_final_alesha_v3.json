@@ -1,0 +1,51 @@
+{
+  "version": 3,
+  "step": 240,
+  "sha256": "ee564ed3791d2f37bd13845c1d20e59b83866801a5655e98915307f515e206da",
+  "T_max": 2,
+  "num_tensors": 730,
+  "num_parameters": 26133120,
+  "loop_config": {
+    "mode": "gated_workspace",
+    "core_start": 12,
+    "core_end": 28,
+    "num_passes": 2,
+    "max_passes": 8,
+    "max_trained_passes": 2,
+    "hc_count": 4,
+    "hidden_size": 2048,
+    "entry_rank": 128,
+    "mixer_rank": 128,
+    "lora_rank": 16,
+    "lora_alpha": 32.0,
+    "coda_lora_rank": 16,
+    "coda_lora_layers": 8,
+    "lora_moe_router": true,
+    "router_lora_rank": 16,
+    "coda_router_lora_rank": 0,
+    "per_pass_conditioning": true,
+    "delta_rms_match": false,
+    "loop_cd_omega": 0.0,
+    "loop_cd_ref": "first",
+    "loop_cd_rms_match": true,
+    "loop_cd_rms_mode": "per_stream",
+    "mixer_layers": [
+      15,
+      19,
+      23,
+      27
+    ],
+    "mixer_source": "core_exit",
+    "s_hat_mode": "rms_match"
+  },
+  "val": {
+    "nll_base_t1": 0.12764845392843477,
+    "nll_t2": 0.11609213047527484,
+    "nll_anchor_only_t2": 0.11609213047527484,
+    "nll_t3": 0.11609213047527484,
+    "nll_control_t1": 0.11609213047527484,
+    "loop_gain_t2": 0.011556323453159933,
+    "state_gain_t2": 0.0,
+    "loop_gain_t3": 0.011556323453159933
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "reroute": {
+  "loop": {
+   "1": 0.11762981436350252
+  },
+  "ctrl": {
+   "1": 0.10313937191450594
+  }
+ },
+ "union_loop": 8.94103851490802,
+ "union_ctrl_if_counted": 8.825114975316048,
+ "ctrl_effective": 8.0,
+ "pass0_identical": true
+}

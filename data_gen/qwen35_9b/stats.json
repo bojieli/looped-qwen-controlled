@@ -1,0 +1,44 @@
+{
+  "gsm8k_train/think": {
+    "n": 600,
+    "correct": 330,
+    "kept": 330,
+    "mean_tokens": 2238.6883333333335,
+    "capped": 265
+  },
+  "math_train/think": {
+    "n": 1400,
+    "correct": 327,
+    "kept": 327,
+    "mean_tokens": 2774.3171428571427,
+    "capped": 1063
+  },
+  "lc_train/think": {
+    "n": 640,
+    "correct": 4,
+    "kept": 4,
+    "mean_tokens": 3063.8015625,
+    "capped": 636
+  },
+  "gsm8k_train/direct": {
+    "n": 320,
+    "correct": 300,
+    "kept": 300,
+    "mean_tokens": 378.240625,
+    "capped": 9
+  },
+  "math_train/direct": {
+    "n": 600,
+    "correct": 362,
+    "kept": 362,
+    "mean_tokens": 746.5333333333333,
+    "capped": 219
+  },
+  "lc_train/direct": {
+    "n": 400,
+    "correct": 230,
+    "kept": 218,
+    "mean_tokens": 726.0725,
+    "capped": 116
+  }
+}

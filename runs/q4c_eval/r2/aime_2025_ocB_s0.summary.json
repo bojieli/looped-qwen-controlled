@@ -1,0 +1,15 @@
+{
+  "arm": "ocB_s0",
+  "suite": "aime_2025",
+  "T": 2,
+  "control_t1": false,
+  "omega": 0.0,
+  "n": 30,
+  "passed": 26,
+  "acc_pct": 86.67,
+  "mean_tokens": 9841.6,
+  "total_tokens": 295249,
+  "wall_sec": 289.59,
+  "tok_per_sec": 1019.5,
+  "trunc_pct": 0.0
+}

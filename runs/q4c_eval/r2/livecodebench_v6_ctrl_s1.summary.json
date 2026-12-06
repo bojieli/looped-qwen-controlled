@@ -1,0 +1,38 @@
+{
+  "arm": "ctrl_s1",
+  "suite": "livecodebench_v6",
+  "T": 1,
+  "control_t1": true,
+  "omega": 0.0,
+  "n": 60,
+  "passed": 38,
+  "acc_pct": 63.33,
+  "mean_tokens": 9159.8,
+  "total_tokens": 549590,
+  "wall_sec": 276.07,
+  "tok_per_sec": 1990.8,
+  "trunc_pct": 0.0,
+  "dsv41_subsets": {
+    "all33": {
+      "n": 13,
+      "expected": 33,
+      "passed": 6,
+      "acc_pct": 46.15,
+      "mean_tokens": 14921.1
+    },
+    "lcb_v6_20": {
+      "n": 9,
+      "expected": 20,
+      "passed": 6,
+      "acc_pct": 66.67,
+      "mean_tokens": 10120.8
+    },
+    "R13": {
+      "n": 6,
+      "expected": 13,
+      "passed": 0,
+      "acc_pct": 0.0,
+      "mean_tokens": 25647.3
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "bench": "lc_test",
+ "mode": "direct",
+ "T": 1,
+ "n": 150,
+ "acc": 0.29333333333333333,
+ "correct": 44,
+ "mean_tokens": 1487.6733333333334,
+ "capped": 73,
+ "checkpoint": null,
+ "loop_cd_omega": 0.0
+}

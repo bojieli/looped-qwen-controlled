@@ -1,0 +1,15 @@
+{
+  "arm": "ocB_s1",
+  "suite": "math500",
+  "T": 2,
+  "control_t1": false,
+  "omega": 0.0,
+  "n": 150,
+  "passed": 141,
+  "acc_pct": 94.0,
+  "mean_tokens": 688.1,
+  "total_tokens": 103220,
+  "wall_sec": 84.62,
+  "tok_per_sec": 1219.8,
+  "trunc_pct": 0.0
+}

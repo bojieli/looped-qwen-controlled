@@ -1,0 +1,15 @@
+{
+  "arm": "stocklow",
+  "suite": "aime_2025",
+  "T": 1,
+  "control_t1": true,
+  "omega": 0.0,
+  "n": 30,
+  "passed": 23,
+  "acc_pct": 76.67,
+  "mean_tokens": 6853.7,
+  "total_tokens": 205610,
+  "wall_sec": 161.91,
+  "tok_per_sec": 1269.9,
+  "trunc_pct": 0.0
+}

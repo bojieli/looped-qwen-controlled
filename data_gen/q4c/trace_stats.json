@@ -1,0 +1,219 @@
+{
+ "by_source": {
+  "cc_cf": {
+   "phase2_prompts": 939,
+   "verified": 728,
+   "kept": 510,
+   "ratio_gt_0.6": 184,
+   "no_verified": 140,
+   "direct": 61,
+   "baseline_median_lt_1000": 71,
+   "recalled_lt_100": 29,
+   "contaminated": 5
+  },
+  "cc_atcoder": {
+   "phase2_prompts": 173,
+   "verified": 121,
+   "ratio_gt_0.6": 28,
+   "kept": 85,
+   "direct": 18,
+   "baseline_median_lt_1000": 15,
+   "no_verified": 37,
+   "contaminated": 4,
+   "recalled_lt_100": 4
+  },
+  "apps_train1": {
+   "phase2_prompts": 40,
+   "verified": 35,
+   "kept": 26,
+   "baseline_median_lt_1000": 2,
+   "ratio_gt_0.6": 5,
+   "direct": 5,
+   "no_verified": 3,
+   "contaminated": 3,
+   "recalled_lt_100": 1
+  },
+  "math_train": {
+   "phase2_prompts": 715,
+   "verified": 565,
+   "ratio_gt_0.6": 155,
+   "kept": 371,
+   "baseline_median_lt_1000": 114,
+   "direct": 89,
+   "contaminated": 35,
+   "no_verified": 36,
+   "recalled_lt_100": 4
+  },
+  "apps_train": {
+   "phase2_prompts": 102,
+   "verified": 79,
+   "ratio_gt_0.6": 19,
+   "kept": 54,
+   "direct": 4,
+   "no_verified": 17,
+   "contaminated": 3,
+   "recalled_lt_100": 3,
+   "baseline_median_lt_1000": 6
+  },
+  "aime_pre24": {
+   "phase2_prompts": 388,
+   "verified": 361,
+   "kept": 207,
+   "direct": 33,
+   "ratio_gt_0.6": 108,
+   "contaminated": 45,
+   "baseline_median_lt_1000": 26,
+   "no_verified": 1,
+   "recalled_lt_100": 1
+  },
+  "lc_pre2305": {
+   "phase2_prompts": 223,
+   "verified": 137,
+   "recalled_lt_100": 17,
+   "baseline_median_lt_1000": 48,
+   "kept": 87,
+   "ratio_gt_0.6": 25,
+   "no_verified": 38,
+   "direct": 17,
+   "contaminated": 8
+  },
+  "numina_olympiads": {
+   "phase2_prompts": 1757,
+   "no_verified": 445,
+   "verified": 1140,
+   "ratio_gt_0.6": 392,
+   "kept": 733,
+   "baseline_median_lt_1000": 172,
+   "direct": 155,
+   "contaminated": 12,
+   "recalled_lt_100": 3
+  },
+  "numina_amc_aime": {
+   "phase2_prompts": 243,
+   "verified": 164,
+   "ratio_gt_0.6": 46,
+   "no_verified": 48,
+   "kept": 112,
+   "baseline_median_lt_1000": 31,
+   "direct": 26,
+   "contaminated": 5,
+   "recalled_lt_100": 1
+  }
+ },
+ "kept_think": 2185,
+ "kept_direct": 408,
+ "kept_think_tokens": {
+  "median": 941,
+  "mean": 1365
+ },
+ "stock_xhigh_median_same_prompts": {
+  "median": 3238.5,
+  "mean": 4210
+ },
+ "ratio_quantiles": {
+  "0.1": 0.127,
+  "0.25": 0.224,
+  "0.5": 0.35,
+  "0.75": 0.466,
+  "0.9": 0.543
+ },
+ "median_reduction_pct": 65.0,
+ "share_from_low_effort": 0.811,
+ "per_source_median_kept_vs_stock": {
+  "cc_cf": [
+   1002.5,
+   3840.0
+  ],
+  "apps_train1": [
+   611.0,
+   4106.5
+  ],
+  "cc_atcoder": [
+   899,
+   4125.5
+  ],
+  "math_train": [
+   842,
+   2428.0
+  ],
+  "aime_pre24": [
+   1012,
+   3205.0
+  ],
+  "lc_pre2305": [
+   538,
+   2597.5
+  ],
+  "apps_train": [
+   1318.5,
+   6213.0
+  ],
+  "numina_olympiads": [
+   1017,
+   3270.0
+  ],
+  "numina_amc_aime": [
+   914.5,
+   2838.75
+  ]
+ },
+ "math_vs_code": {
+  "code": {
+   "kept": 762,
+   "median_kept": 915.5,
+   "median_baseline": 3859.25,
+   "median_ratio": 0.302,
+   "share_low_effort": 0.831
+  },
+  "math": {
+   "kept": 1423,
+   "median_kept": 953,
+   "median_baseline": 2947.5,
+   "median_ratio": 0.368,
+   "share_low_effort": 0.8
+  }
+ },
+ "code_share_of_kept": 0.349,
+ "recall_phrasing_share": 0.553,
+ "per_effort_phase2": {
+  "xhigh": {
+   "attempts": 18320,
+   "correct_pct": 64.5,
+   "truncated_pct": 7.4
+  },
+  "low": {
+   "attempts": 18320,
+   "correct_pct": 55.2,
+   "truncated_pct": 16.3
+  }
+ },
+ "contamination": {
+  "eval_items": 570,
+  "dropped": 120,
+  "of_which_exact_match": 0,
+  "of_which_near_duplicate_ge30pct_8grams": 3,
+  "rule": "dropped if exact normalised match or >= 3 shared 8-grams with any eval prompt (stock phrases shared by >= 5 eval items ignored)",
+  "ids": [
+   "cc_atcoder/p00383 Points on a Straight Line",
+   "cc_cf/862_E. Mahmoud and Ehab and the function",
+   "cc_atcoder/p00874 Cubist Artwork",
+   "cc_cf/1036_C. Classy Numbers",
+   "cc_cf/1029_E. Tree with Small Distances",
+   "cc_atcoder/p00896 Weaker than Planned",
+   "apps/49",
+   "cc_atcoder/p02013 Prime Routing",
+   "apps/2348",
+   "cc_cf/1466_E. Apollo versus Pan",
+   "apps/513",
+   "cc_cf/660_E. Different Subsets For All Tuples",
+   "math_train/geometry/561",
+   "aime/2002-I-13",
+   "math_train/precalculus/88",
+   "aime/2008-I-13",
+   "math_train/geometry/628",
+   "apps/2303",
+   "aime/2022-I-7",
+   "lc_train/decode-ways-ii"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "arm": "T2",
+ "bench": "math500",
+ "n": 150,
+ "acc": 0.9333333333333333,
+ "mean_tokens": 790.9666666666667,
+ "mean_think_tokens": 475.0733333333333,
+ "capped": 0,
+ "no_answer": 0,
+ "agg_tok_s": 1202.8429505983815,
+ "wall_s": 98.63714954722673,
+ "temperature": 0.0,
+ "seed": null
+}

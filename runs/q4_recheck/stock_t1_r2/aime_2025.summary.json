@@ -1,0 +1,15 @@
+{
+  "arm": "stock_t1",
+  "suite": "aime_2025",
+  "T": 1,
+  "control_t1": true,
+  "omega": 0.0,
+  "n": 30,
+  "passed": 28,
+  "acc_pct": 93.33,
+  "mean_tokens": 8898.1,
+  "total_tokens": 266943,
+  "wall_sec": 186.59,
+  "tok_per_sec": 1430.6,
+  "trunc_pct": 6.67
+}

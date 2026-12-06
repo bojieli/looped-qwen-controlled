@@ -1,0 +1,12 @@
+{
+ "bench": "humaneval",
+ "mode": "direct",
+ "T": 2,
+ "n": 164,
+ "acc": 0.8719512195121951,
+ "correct": 143,
+ "mean_tokens": 198.8109756097561,
+ "capped": 0,
+ "checkpoint": "runs/v3_30b_loop/s1b/ckpt_600.safetensors",
+ "loop_cd_omega": 0.0
+}

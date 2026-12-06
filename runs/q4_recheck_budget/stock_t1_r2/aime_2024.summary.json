@@ -1,0 +1,15 @@
+{
+  "arm": "stock_t1",
+  "suite": "aime_2024",
+  "T": 1,
+  "control_t1": true,
+  "omega": 0.0,
+  "n": 30,
+  "passed": 29,
+  "acc_pct": 96.67,
+  "mean_tokens": 6499.5,
+  "total_tokens": 194984,
+  "wall_sec": 154.4,
+  "tok_per_sec": 1262.9,
+  "trunc_pct": 0.0
+}

@@ -1,0 +1,15 @@
+{
+  "arm": "glm_s0",
+  "suite": "aime_2024",
+  "T": 2,
+  "control_t1": false,
+  "omega": 0.0,
+  "n": 30,
+  "passed": 26,
+  "acc_pct": 86.67,
+  "mean_tokens": 4971.1,
+  "total_tokens": 149132,
+  "wall_sec": 253.28,
+  "tok_per_sec": 588.8,
+  "trunc_pct": 0.0
+}

@@ -1,0 +1,144 @@
+{"id": "math500/test/precalculus/807.json", "ok": true, "tokens": 16, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\left(3, \\frac{\\pi}{2}\\right)}"}
+{"id": "math500/test/intermediate_algebra/1994.json", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{p - q}"}
+{"id": "math500/test/algebra/2584.json", "ok": false, "tokens": 10, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{13}{6}}"}
+{"id": "math500/test/number_theory/572.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 9"}
+{"id": "math500/test/algebra/1349.json", "ok": false, "tokens": 1, "think_tokens": 0, "finish": "stop", "text": " Carla"}
+{"id": "math500/test/prealgebra/1622.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{42}"}
+{"id": "math500/test/number_theory/515.json", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{216}"}
+{"id": "math500/test/precalculus/927.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{90}"}
+{"id": "math500/test/algebra/2036.json", "ok": true, "tokens": 10, "think_tokens": 0, "finish": "stop", "text": " \\boxed{3\\sqrt{13}}"}
+{"id": "math500/test/prealgebra/1139.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 6"}
+{"id": "math500/test/number_theory/1032.json", "ok": true, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2220}"}
+{"id": "math500/test/intermediate_algebra/1197.json", "ok": false, "tokens": 11, "think_tokens": 0, "finish": "stop", "text": " \\boxed{-\\frac{1}{21}}"}
+{"id": "math500/test/number_theory/737.json", "ok": false, "tokens": 4, "think_tokens": 0, "finish": "stop", "text": " 284"}
+{"id": "math500/test/geometry/248.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 5"}
+{"id": "math500/test/precalculus/1303.json", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{10}"}
+{"id": "math500/test/precalculus/990.json", "ok": false, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " \\boxed{5 - 2i}"}
+{"id": "math500/test/intermediate_algebra/134.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{-50}"}
+{"id": "math500/test/precalculus/1199.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\pi}"}
+{"id": "math500/test/geometry/434.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 28"}
+{"id": "math500/test/intermediate_algebra/1000.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 2"}
+{"id": "math500/test/algebra/1098.json", "ok": true, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{6+9i}"}
+{"id": "math500/test/intermediate_algebra/607.json", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1352}"}
+{"id": "math500/test/algebra/1837.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 4"}
+{"id": "math500/test/algebra/2193.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{5}"}
+{"id": "math500/test/algebra/2427.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "math500/test/intermediate_algebra/1388.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " -1, 2"}
+{"id": "math500/test/counting_and_probability/525.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 96"}
+{"id": "math500/test/prealgebra/1840.json", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{64}"}
+{"id": "math500/test/precalculus/779.json", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " -2 + 9i"}
+{"id": "math500/test/counting_and_probability/666.json", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1050}"}
+{"id": "math500/test/number_theory/864.json", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{55_8}"}
+{"id": "math500/test/prealgebra/1302.json", "ok": false, "tokens": 10, "think_tokens": 0, "finish": "stop", "text": " \\boxed{11\\sqrt{2}}"}
+{"id": "math500/test/counting_and_probability/134.json", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{720}"}
+{"id": "math500/test/algebra/1072.json", "ok": false, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{1}{5}}"}
+{"id": "math500/test/counting_and_probability/119.json", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{-125}"}
+{"id": "math500/test/number_theory/627.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{0}"}
+{"id": "math500/test/intermediate_algebra/428.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{5}"}
+{"id": "math500/test/geometry/967.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 72"}
+{"id": "math500/test/algebra/24.json", "ok": true, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2000}"}
+{"id": "math500/test/number_theory/45.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 12"}
+{"id": "math500/test/prealgebra/930.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 12"}
+{"id": "math500/test/geometry/627.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 10"}
+{"id": "math500/test/algebra/2214.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{6}"}
+{"id": "math500/test/intermediate_algebra/1454.json", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{100}"}
+{"id": "math500/test/prealgebra/1558.json", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1.03}"}
+{"id": "math500/test/geometry/178.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2}"}
+{"id": "math500/test/precalculus/285.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{6}"}
+{"id": "math500/test/algebra/305.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " -1"}
+{"id": "math500/test/algebra/1265.json", "ok": true, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{3}{2}}"}
+{"id": "math500/test/prealgebra/1388.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{83}"}
+{"id": "math500/test/number_theory/1055.json", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{210}"}
+{"id": "math500/test/intermediate_algebra/1217.json", "ok": true, "tokens": 23, "think_tokens": 0, "finish": "stop", "text": " \\boxed{x^5 - x^4 + x^3 - x^2 + x - 1}"}
+{"id": "math500/test/prealgebra/951.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{12}"}
+{"id": "math500/test/precalculus/1105.json", "ok": true, "tokens": 10, "think_tokens": 0, "finish": "stop", "text": " \\boxed{-\\frac{\\pi}{6}}"}
+{"id": "math500/test/prealgebra/572.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " 0.15"}
+{"id": "math500/test/algebra/187.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{3}"}
+{"id": "math500/test/algebra/769.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{11}"}
+{"id": "math500/test/intermediate_algebra/1168.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{16}"}
+{"id": "math500/test/algebra/722.json", "ok": true, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{9901}"}
+{"id": "math500/test/prealgebra/1247.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{5}"}
+{"id": "math500/test/intermediate_algebra/956.json", "ok": false, "tokens": 11, "think_tokens": 0, "finish": "stop", "text": " \\boxed{(3, 3, 1)}"}
+{"id": "math500/test/intermediate_algebra/1247.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " -18"}
+{"id": "math500/test/precalculus/675.json", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\sqrt{13}}"}
+{"id": "math500/test/intermediate_algebra/279.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{10}"}
+{"id": "math500/test/precalculus/1146.json", "ok": true, "tokens": 11, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{35}{64}}"}
+{"id": "math500/test/prealgebra/1747.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1}"}
+{"id": "math500/test/algebra/2046.json", "ok": false, "tokens": 19, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2x^3 - x^2 - 6x - 6}"}
+{"id": "math500/test/prealgebra/1233.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 30"}
+{"id": "math500/test/precalculus/1313.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{46}"}
+{"id": "math500/test/intermediate_algebra/207.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " -1"}
+{"id": "math500/test/number_theory/46.json", "ok": true, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{40_9}"}
+{"id": "math500/test/number_theory/516.json", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2516}"}
+{"id": "math500/test/geometry/456.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 3"}
+{"id": "math500/test/algebra/2253.json", "ok": false, "tokens": 14, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{3\\sqrt{2}}{2}}"}
+{"id": "math500/test/precalculus/24313.json", "ok": false, "tokens": 23, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{\\cos^2 x - \\sin^2 x}{\\sin x \\cos x}}"}
+{"id": "math500/test/counting_and_probability/1114.json", "ok": true, "tokens": 11, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{11}{36}}"}
+{"id": "math500/test/intermediate_algebra/623.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{0}"}
+{"id": "math500/test/algebra/1004.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{4}"}
+{"id": "math500/test/intermediate_algebra/47.json", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{(0, -3)}"}
+{"id": "math500/test/prealgebra/192.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2}"}
+{"id": "math500/test/intermediate_algebra/1849.json", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1001}"}
+{"id": "math500/test/algebra/1035.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2}"}
+{"id": "math500/test/algebra/2700.json", "ok": true, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{3}{2}}"}
+{"id": "math500/test/intermediate_algebra/2046.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1}"}
+{"id": "math500/test/algebra/893.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1}"}
+{"id": "math500/test/geometry/353.json", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\sqrt{5}}"}
+{"id": "math500/test/prealgebra/307.json", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{240}"}
+{"id": "math500/test/algebra/567.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1}"}
+{"id": "math500/test/algebra/892.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " -1"}
+{"id": "math500/test/number_theory/357.json", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{213}"}
+{"id": "math500/test/prealgebra/1761.json", "ok": true, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{3}{2}}"}
+{"id": "math500/test/algebra/2023.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 2"}
+{"id": "math500/test/counting_and_probability/377.json", "ok": false, "tokens": 11, "think_tokens": 0, "finish": "stop", "text": " \\boxed{0.08192}"}
+{"id": "math500/test/algebra/873.json", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{25}"}
+{"id": "math500/test/prealgebra/1646.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 60"}
+{"id": "math500/test/precalculus/34.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1}"}
+{"id": "math500/test/intermediate_algebra/662.json", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1, 9}"}
+{"id": "math500/test/prealgebra/105.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{East}"}
+{"id": "math500/test/prealgebra/1924.json", "ok": true, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2k+2}"}
+{"id": "math500/test/precalculus/1300.json", "ok": false, "tokens": 22, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\begin{pmatrix} 1 \\\\ 0 \\\\ 1 \\end{pmatrix}}"}
+{"id": "math500/test/geometry/183.json", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{145}"}
+{"id": "math500/test/intermediate_algebra/582.json", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{260}"}
+{"id": "math500/test/intermediate_algebra/431.json", "ok": true, "tokens": 11, "think_tokens": 0, "finish": "stop", "text": " \\boxed{(a+5)(b+2)}"}
+{"id": "math500/test/intermediate_algebra/558.json", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " (0, 3)"}
+{"id": "math500/test/intermediate_algebra/362.json", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{24}"}
+{"id": "math500/test/prealgebra/1804.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 29"}
+{"id": "math500/test/intermediate_algebra/515.json", "ok": true, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{4}{3}}"}
+{"id": "math500/test/number_theory/914.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{7}"}
+{"id": "math500/test/intermediate_algebra/894.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2}"}
+{"id": "math500/test/precalculus/44.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 30"}
+{"id": "math500/test/intermediate_algebra/345.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1}"}
+{"id": "math500/test/counting_and_probability/23957.json", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{210}"}
+{"id": "math500/test/algebra/2058.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{13}"}
+{"id": "math500/test/algebra/2593.json", "ok": false, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{100}"}
+{"id": "math500/test/intermediate_algebra/1898.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " -1"}
+{"id": "math500/test/counting_and_probability/1060.json", "ok": true, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1260}"}
+{"id": "math500/test/algebra/2157.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2}"}
+{"id": "math500/test/algebra/2251.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{3}"}
+{"id": "math500/test/intermediate_algebra/232.json", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{61}"}
+{"id": "math500/test/prealgebra/1733.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " -10"}
+{"id": "math500/test/intermediate_algebra/128.json", "ok": false, "tokens": 1, "think_tokens": 0, "finish": "stop", "text": " odd"}
+{"id": "math500/test/prealgebra/505.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{6}"}
+{"id": "math500/test/algebra/1332.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{9}"}
+{"id": "math500/test/geometry/283.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 8"}
+{"id": "math500/test/algebra/972.json", "ok": true, "tokens": 10, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{11}{2}}"}
+{"id": "math500/test/algebra/2232.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " -1"}
+{"id": "math500/test/intermediate_algebra/1063.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " -1"}
+{"id": "math500/test/number_theory/847.json", "ok": false, "tokens": 11, "think_tokens": 0, "finish": "stop", "text": " \\boxed{42210_5}"}
+{"id": "math500/test/algebra/661.json", "ok": false, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{4}"}
+{"id": "math500/test/geometry/1140.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 24"}
+{"id": "math500/test/number_theory/753.json", "ok": true, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{13}"}
+{"id": "math500/test/algebra/246.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 8"}
+{"id": "math500/test/prealgebra/1686.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{4}"}
+{"id": "math500/test/prealgebra/1807.json", "ok": true, "tokens": 7, "think_tokens": 0, "finish": "stop", "text": " \\boxed{120}"}
+{"id": "math500/test/intermediate_algebra/1126.json", "ok": false, "tokens": 6, "think_tokens": 0, "finish": "stop", "text": " \\boxed{12}"}
+{"id": "math500/test/prealgebra/1297.json", "ok": false, "tokens": 2, "think_tokens": 0, "finish": "stop", "text": " 9"}
+{"id": "math500/test/intermediate_algebra/2022.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " {6}"}
+{"id": "math500/test/number_theory/1257.json", "ok": false, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " \\boxed{133_5}"}
+{"id": "math500/test/counting_and_probability/430.json", "ok": false, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\frac{1}{5}}"}
+{"id": "math500/test/intermediate_algebra/1151.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{1}"}
+{"id": "math500/test/number_theory/156.json", "ok": false, "tokens": 3, "think_tokens": 0, "finish": "stop", "text": " 13"}
+{"id": "math500/test/number_theory/612.json", "ok": true, "tokens": 5, "think_tokens": 0, "finish": "stop", "text": " \\boxed{2}"}
+{"id": "math500/test/counting_and_probability/159.json", "ok": true, "tokens": 9, "think_tokens": 0, "finish": "stop", "text": " \\boxed{28800}"}
+{"id": "math500/test/precalculus/477.json", "ok": false, "tokens": 8, "think_tokens": 0, "finish": "stop", "text": " \\boxed{\\sqrt{35}}"}

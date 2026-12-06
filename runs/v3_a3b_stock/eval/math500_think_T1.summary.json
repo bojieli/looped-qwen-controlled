@@ -1,0 +1,12 @@
+{
+ "bench": "math500",
+ "mode": "think",
+ "T": 1,
+ "n": 150,
+ "acc": 0.8,
+ "correct": 120,
+ "mean_tokens": 7351.7266666666665,
+ "capped": 26,
+ "checkpoint": null,
+ "loop_cd_omega": 0.0
+}
