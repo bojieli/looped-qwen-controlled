@@ -66,7 +66,7 @@ ax.text(6.5, 3.2, "+ small trained adapter", fontsize=13.5, color=ORANGE, fontwe
 fig.savefig("article/fig1_looped_model.png", dpi=120, facecolor=BG); plt.close(fig)
 
 # ---------- 2. Qwen3.6 / 3.5: stock -> fine-tune only -> looped ----------
-fig = base("Qwen3.5 and Qwen3.6: looping cuts thinking beyond fine-tuning",
+fig = base("Qwen3.5 and 3.6: the loop cuts thinking beyond training alone",
            "Mean thinking tokens per problem. Accuracy in brackets.",
            "150 problems per test (GSM8K, MATH-500, MMLU-Pro), with the same cap on thinking for every model.\n"
            "Qwen3.6-35B: average of 5 independent training runs. Qwen3.5-35B: average of 2; the stock model was not run on the mixed-subject exam.")
@@ -91,7 +91,7 @@ for k, ((model, bench), vals) in enumerate(D.items()):
 fig.savefig("article/fig2_qwen36_loop.png", dpi=120, facecolor=BG); plt.close(fig)
 
 # ---------- 3. link cut ----------
-fig = base("Cut the link between passes and the long reasoning returns",
+fig = base("Close the gate between passes and the long reasoning returns",
            "Qwen3.6-35B on grade-school math, mean thinking tokens per problem. \"Link cut\" is the same looped adapter with the gate forced\nto zero at test time, so the second pass no longer sees the first.",
            "150 grade-school math problems, same cap on thinking. Accuracy: original 96.7%, link cut 96.7%, no loop 96.0%, looped 97.3%.\n"
            "Two more separately trained adapters give the same pattern (276 to 2,343 and 269 to 2,334). Longer on 150 of 150 problems for all three.")
@@ -102,7 +102,7 @@ ax.set_yticklabels(ax.get_yticklabels(), fontsize=16)
 fig.savefig("article/fig3_link_cut.png", dpi=120, facecolor=BG); plt.close(fig)
 
 # ---------- 4. Qwen4 ----------
-fig = base("Qwen4: looping adds nothing to the same training without it",
+fig = base("Qwen4: no looped design beats the same training without a loop",
            "Mean thinking tokens per problem. Accuracy in brackets. Every trained model lands near the stock model's own low-effort setting.",
            "Qwen4-35B, trained on 2,185 checked solutions 65% shorter than its own. Trained models: average of 2 independent training runs. Same cap on thinking for all.\n"
            "Tests: MATH-500 (150 problems, one run), AIME 2025 (30 problems, 3 runs), LiveCodeBench v6 (60 problems, 3 runs).\n"
@@ -121,7 +121,7 @@ fig.savefig("article/fig4_qwen4.png", dpi=120, facecolor=BG); plt.close(fig)
 
 # ---------- 5. stock Qwen3.6 vs stock Qwen4 (medians) ----------
 import json, statistics as st
-fig = base("Stock Qwen4 thinks 25–37× less than stock Qwen3.6",
+fig = base("Before any training, Qwen4 thinks 25–37× less than Qwen3.6",
            "Thinking tokens on a typical problem (median, log scale). Both models unmodified, same 150 problems per test.",
            "Tests: GSM8K, MATH-500, MMLU-Pro. Accuracy, Qwen3.6 / Qwen4: 96.7% / 94.7%, 94.0% / 91.3%, 85.3% / 83.3%.\nQwen4 used fewer thinking tokens on 446 of the 450 problems.")
 ax = fig.add_axes([0.2, 0.2, 0.73, 0.52]); clean(ax)
@@ -141,7 +141,7 @@ legend(fig, [("Qwen4-35B", ORANGE), ("Qwen3.6-35B", GREY)])
 fig.savefig("article/fig5_stock_medians.png", dpi=120, facecolor=BG); plt.close(fig)
 
 # ---------- 7. AIME 2024: generous limit vs a 4,096-token limit ----------
-fig = base("A tight token limit turns a 91% test into a coin flip",
+fig = base("Under a 4,096-token limit, a 91% score falls to about 55%",
            "Contest math (AIME 2024, 30 problems), Qwen4-35B. Each dot is one full run; the line is the average of three.",
            "\"Within 4,096 tokens\" counts only answers that were both correct and finished inside 4,096 tokens, recounted from the same three runs.\n"
            "12–13 of the 30 problems need more than 4,096 tokens, for both models. Diamonds: a typical community report under this limit (40% and 60%, one run each).")

@@ -27,7 +27,7 @@ def fit(text, w_in, h_in, ncols, fs_max, gap=0.25):
 def traces(out, title, problem, panels, foot):
     """panels: (name, colour, record, x, w, ncols, fs_max)"""
     fig = plt.figure(figsize=(W, H), facecolor=BG)
-    fig.text(0.04, 0.93, title, fontsize=27, fontweight="bold", color=INK)
+    fig.text(0.04, 0.93, title, fontsize=24, fontweight="bold", color=INK)
     fig.text(0.04, 0.885, "Question:  " + "\n".join(textwrap.wrap(problem, 145)), fontsize=12.5, color=SEC, va="top", linespacing=1.4, parse_math=False)
     top, bot, pad = 0.735, 0.075, 0.012
     bg = fig.add_axes([0, 0, 1, 1], zorder=0); bg.axis("off"); bg.set_xlim(0, 1); bg.set_ylim(0, 1)
@@ -48,9 +48,9 @@ item = {it["id"]: it for it in benchlib.load_bench("gsm8k_test", 150)}[pid]
 prob = item["prompt"].split("\n\nPut your final answer")[0].strip().replace("\n", " ").replace("  ", " ")
 assert S[pid]["ok"] and C[pid]["ok"] and O[pid]["ok"]
 FOOT = "Complete, unedited reasoning of each version on the same question; all answered correctly. Longer text is set smaller only so that all of it fits."
-traces("article/fig0_one_question.png", f"Same model, same question: {S[pid]['think_tokens']:,} tokens of thinking, or {O[pid]['think_tokens']}", prob,
+traces("article/fig0_one_question.png", f"One question: Qwen3.6 thinks for {S[pid]['think_tokens']:,} tokens, {O[pid]['think_tokens']} with a looped adapter", prob,
        [("Qwen3.6, original", GREY, S[pid], 0.04, 0.60, 4, 12), ("Qwen3.6 + looped adapter", ORANGE, O[pid], 0.665, 0.295, 1, 15)], FOOT)
-traces("article/fig2_three_versions.png", "Add the missing comparison: the same training without the loop", prob,
+traces("article/fig2_three_versions.png", f"Training without a loop already gets to {C[pid]['think_tokens']} tokens; the loop reaches {O[pid]['think_tokens']}", prob,
        [("Original", GREY, S[pid], 0.04, 0.41, 3, 12), ("Same training, no loop", BLUE, C[pid], 0.47, 0.245, 1, 13), ("Looped adapter", ORANGE, O[pid], 0.735, 0.225, 1, 13)], FOOT)
 
 # shared chart helpers
@@ -69,7 +69,7 @@ B = [("gsm8k_test", "Grade-school math"), ("math500", "Competition math"), ("mml
 
 # per-problem scatter: looped vs no-loop
 stats = {}
-fig = base("Problem by problem, the looped adapter usually thinks less",
+fig = base("The looped adapter thinks less on most problems, but not all",
            "Each dot is one problem: thinking tokens with the same training but no loop (across) and with the looped adapter (up).\nDots below the dashed line are problems where the looped adapter thought less.",
            "Qwen3.6-35B, 150 problems per test (GSM8K, MATH-500, MMLU-Pro), first of five training runs. Both axes are logarithmic.")
 for i, (k, name) in enumerate(B):
@@ -89,7 +89,7 @@ for i, (k, name) in enumerate(B):
 fig.savefig("article/fig3_per_problem.png", dpi=120, facecolor=BG); plt.close(fig)
 
 # typical problem: medians of the three versions
-fig = base("Typical problem: training saves most, the loop adds more",
+fig = base("Qwen3.6: training cuts thinking about 80%, the loop cuts more",
            "Thinking tokens on a typical problem (median, log scale) for three versions of Qwen3.6-35B.",
            "150 problems per test (GSM8K, MATH-500, MMLU-Pro), first of five training runs. Percentages are the reduction from the version to the right.")
 ax = fig.add_axes([0.2, 0.2, 0.73, 0.5]); clean(ax); meds = {}
