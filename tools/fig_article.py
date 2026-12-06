@@ -66,22 +66,22 @@ ax.text(6.5, 3.2, "+ small trained adapter", fontsize=13.5, color=ORANGE, fontwe
 fig.savefig("article/fig1_looped_model.png", dpi=120, facecolor=BG); plt.close(fig)
 
 # ---------- 2. Qwen3.6 / 3.5: stock -> fine-tune only -> looped ----------
-fig = base("Qwen3.5 and 3.6: the loop cuts thinking beyond training alone",
+fig = base("Qwen3.5 and 3.6: the loop cuts thinking beyond the control",
            "Mean thinking tokens per problem. Accuracy in brackets.",
-           "150 problems per test (GSM8K, MATH-500, MMLU-Pro), with the same cap on thinking for every model.\n"
-           "Qwen3.6-35B: average of 5 independent training runs. Qwen3.5-35B: average of 2; the stock model was not run on the mixed-subject exam.")
-legend(fig, [("Original model", GREY), ("Same training, no loop", BLUE), ("Looped adapter", ORANGE)])
+           "150 problems per benchmark (GSM8K, MATH-500, MMLU-Pro), with the same thinking budget for every model.\n"
+           "Qwen3.6-35B: average of 5 seeds. Qwen3.5-35B: average of 2; stock was not run on MMLU-Pro.")
+legend(fig, [("Stock model", GREY), ("No-loop control", BLUE), ("Looped adapter", ORANGE)])
 D = {("Qwen3.6-35B", "GSM8K"): [(2822, 96.7), (747, 96.5), (268, 95.3)], ("Qwen3.6-35B", "MATH-500"): [(6243, 94.0), (1918, 92.9), (1286, 91.2)],
      ("Qwen3.6-35B", "MMLU-Pro"): [(6051, 85.3), (1697, 84.0), (1134, 83.1)],
      ("Qwen3.5-35B", "GSM8K"): [(3118, 96.7), (597, 96.7), (285, 97.3)], ("Qwen3.5-35B", "MATH-500"): [(6177, 93.3), (2555, 90.7), (1072, 92.3)],
      ("Qwen3.5-35B", "MMLU-Pro"): [None, (4346, 84.7), (1099, 85.3)]}
-NAMES = {"GSM8K": "grade-school math", "MATH-500": "competition math", "MMLU-Pro": "mixed-subject exam"}
+NAMES = {"GSM8K": "GSM8K", "MATH-500": "MATH-500", "MMLU-Pro": "MMLU-Pro"}
 for k, ((model, bench), vals) in enumerate(D.items()):
     r, c = divmod(k, 3)
     ax = fig.add_axes([0.095 + c * 0.31, 0.47 - r * 0.33, 0.225, 0.22])
-    rows = [(n, v[0], col, f"({v[1]:.1f}%)") for n, v, col in zip(["Stock", "No loop", "Looped"], vals, [GREY, BLUE, ORANGE]) if v]
+    rows = [(n, v[0], col, f"({v[1]:.1f}%)") for n, v, col in zip(["Stock", "Control", "Looped"], vals, [GREY, BLUE, ORANGE]) if v]
     panel(ax, f"{model[:7]} · {NAMES[bench]}", rows, 9300, ticks=[0, 2000, 4000, 6000])
-    if not vals[0]: ax.set_ylim(-0.6, 2.6); ax.set_yticks([0, 1, 2]); ax.set_yticklabels(["Looped", "No loop", "Stock"], color=INK, fontsize=14); ax.text(80, 2, "not measured", va="center", fontsize=12.5, color=SEC)
+    if not vals[0]: ax.set_ylim(-0.6, 2.6); ax.set_yticks([0, 1, 2]); ax.set_yticklabels(["Looped", "Control", "Stock"], color=INK, fontsize=14); ax.text(80, 2, "not measured", va="center", fontsize=12.5, color=SEC)
     if vals[0]:
         for b in ax.patches: pass
     # re-place bars when stock missing
@@ -92,27 +92,27 @@ fig.savefig("article/fig2_qwen36_loop.png", dpi=120, facecolor=BG); plt.close(fi
 
 # ---------- 3. link cut ----------
 fig = base("Close the gate between passes and the long reasoning returns",
-           "Qwen3.6-35B on grade-school math, mean thinking tokens per problem. \"Link cut\" is the same looped adapter with the gate forced\nto zero at test time, so the second pass no longer sees the first.",
-           "150 grade-school math problems, same cap on thinking. Accuracy: original 96.7%, link cut 96.7%, no loop 96.0%, looped 97.3%.\n"
+           "Qwen3.6-35B on GSM8K, mean thinking tokens per problem. \"Link cut\" is the same looped adapter with the gate forced\nto zero at test time, so the second pass no longer sees the first.",
+           "150 GSM8K problems, same thinking budget. Accuracy: stock 96.7%, link cut 96.7%, control 96.0%, looped 97.3%.\n"
            "Two more separately trained adapters give the same pattern (276 to 2,343 and 269 to 2,334). Longer on 150 of 150 problems for all three.")
 ax = fig.add_axes([0.24, 0.17, 0.68, 0.55])
-panel(ax, "", [("Original model", 2822, GREY, ""), ("Looped adapter,\nlink cut", 2145, ORANGE, "second pass no longer sees the first"),
-               ("Same training,\nno loop", 676, BLUE, ""), ("Looped adapter", 253, ORANGE, "second pass reads the first through a gate about 1% open")], 4300, ticks=[0, 1000, 2000, 3000])
+panel(ax, "", [("Stock model", 2822, GREY, ""), ("Looped adapter,\nlink cut", 2145, ORANGE, "second pass no longer sees the first"),
+               ("No-loop\ncontrol", 676, BLUE, ""), ("Looped adapter", 253, ORANGE, "second pass reads the first through a gate about 1% open")], 4300, ticks=[0, 1000, 2000, 3000])
 ax.set_yticklabels(ax.get_yticklabels(), fontsize=16)
 fig.savefig("article/fig3_link_cut.png", dpi=120, facecolor=BG); plt.close(fig)
 
 # ---------- 4. Qwen4 ----------
-fig = base("Qwen4: no looped design beats the same training without a loop",
+fig = base("Qwen4: no looped design beats the no-loop control",
            "Mean thinking tokens per problem. Accuracy in brackets. Every trained model lands near the stock model's own low-effort setting.",
-           "Qwen4-35B, trained on 2,185 checked solutions 65% shorter than its own. Trained models: average of 2 independent training runs. Same cap on thinking for all.\n"
+           "Qwen4-35B, trained on 2,185 checked solutions 65% shorter than its own. Trained models: average of 2 seeds. Same thinking budget for all.\n"
            "Tests: MATH-500 (150 problems, one run), AIME 2025 (30 problems, 3 runs), LiveCodeBench v6 (60 problems, 3 runs).\n"
-           "No looped design is consistently shorter or more accurate than the no-loop training across both training runs.")
-legend(fig, [("Stock model (highest / low effort)", GREY), ("Same training, no loop", BLUE), ("Looped adapters, three designs", ORANGE)])
-names = ["Stock, highest effort", "Stock, low effort", "Same training, no loop", "Looped, design 1", "Looped, design 2", "Looped, design 3"]
+           "No looped design is consistently shorter or more accurate than the no-loop control across both seeds.")
+legend(fig, [("Stock model (highest / low effort)", GREY), ("No-loop control", BLUE), ("Looped adapters, three designs", ORANGE)])
+names = ["Stock, highest effort", "Stock, low effort", "No-loop control", "Looped, design 1", "Looped, design 2", "Looped, design 3"]
 cols = [GREY, GREY2, BLUE, ORANGE, ORANGE, ORANGE]
-Q = {"Competition math": ([509, 309, 382, 412, 393, 347], [93.3, 93.3, 94.3, 93.3, 94.3, 93.7], 760, [0, 200, 400]),
-     "Contest math (harder)": ([7441, 6527, 7124, 7305, 8202, 6983], [90.0, 81.1, 90.0, 88.4, 87.3, 90.0], 12200, [0, 4000, 8000]),
-     "Coding": ([9888, 8538, 8567, 8945, 8819, 8608], [67.8, 58.3, 58.9, 61.4, 60.3, 58.4], 14800, [0, 4000, 8000])}
+Q = {"MATH-500": ([509, 309, 382, 412, 393, 347], [93.3, 93.3, 94.3, 93.3, 94.3, 93.7], 760, [0, 200, 400]),
+     "AIME 2025": ([7441, 6527, 7124, 7305, 8202, 6983], [90.0, 81.1, 90.0, 88.4, 87.3, 90.0], 12200, [0, 4000, 8000]),
+     "LiveCodeBench v6": ([9888, 8538, 8567, 8945, 8819, 8608], [67.8, 58.3, 58.9, 61.4, 60.3, 58.4], 14800, [0, 4000, 8000])}
 for c, (bench, (tk, acc, xmax, ticks)) in enumerate(Q.items()):
     ax = fig.add_axes([0.215 + c * 0.265, 0.19, 0.215, 0.52])
     panel(ax, bench, [(n, t, col, f"({a:.1f}%)") for n, t, col, a in zip(names, tk, cols, acc)], xmax, ticks=ticks)
@@ -122,10 +122,10 @@ fig.savefig("article/fig4_qwen4.png", dpi=120, facecolor=BG); plt.close(fig)
 # ---------- 5. stock Qwen3.6 vs stock Qwen4 (medians) ----------
 import json, statistics as st
 fig = base("Before any training, Qwen4 thinks 25–37× less than Qwen3.6",
-           "Thinking tokens on a typical problem (median, log scale). Both models unmodified, same 150 problems per test.",
+           "Median thinking tokens (log scale). Both models stock, same 150 problems per benchmark.",
            "Tests: GSM8K, MATH-500, MMLU-Pro. Accuracy, Qwen3.6 / Qwen4: 96.7% / 94.7%, 94.0% / 91.3%, 85.3% / 83.3%.\nQwen4 used fewer thinking tokens on 446 of the 450 problems.")
 ax = fig.add_axes([0.2, 0.2, 0.73, 0.52]); clean(ax)
-for y, (k, name) in zip([2, 1, 0], [("gsm8k_test", "Grade-school math"), ("math500", "Competition math"), ("mmlupro", "Mixed-subject exam")]):
+for y, (k, name) in zip([2, 1, 0], [("gsm8k_test", "GSM8K"), ("math500", "MATH-500"), ("mmlupro", "MMLU-Pro")]):
     a = st.median(json.loads(l)["think_tokens"] for l in open(f"runs/a3b_stock/eval_budget/{k}_think_T1.jsonl"))
     q = st.median(json.loads(l)["think_tokens"] for l in open(f"runs/q4_stock/eval/{k}_think.jsonl"))
     ax.plot([q, a], [y, y], color=GRID, lw=6, solid_capstyle="round", zorder=1)
@@ -142,12 +142,12 @@ fig.savefig("article/fig5_stock_medians.png", dpi=120, facecolor=BG); plt.close(
 
 # ---------- 7. AIME 2024: generous limit vs a 4,096-token limit ----------
 fig = base("Under a 4,096-token limit, a 91% score falls to about 55%",
-           "Contest math (AIME 2024, 30 problems), Qwen4-35B. Each dot is one full run; the line is the average of three.",
+           "AIME 2024 (30 problems), Qwen4-35B. Each dot is one full run; the line is the average of three.",
            "\"Within 4,096 tokens\" counts only answers that were both correct and finished inside 4,096 tokens, recounted from the same three runs.\n"
            "12–13 of the 30 problems need more than 4,096 tokens, for both models. Diamonds: a typical community report under this limit (40% and 60%, one run each).")
-legend(fig, [("Original model", "#8f8d86"), ("Looped adapter, 3 passes", ORANGE)])
-R = {"No tight limit": {"Original model": [27, 27, 28], "Looped adapter": [26, 27, 28]},
-     "Within 4,096 tokens": {"Original model": [14, 17, 17], "Looped adapter": [15, 18, 18]}}
+legend(fig, [("Stock model", "#8f8d86"), ("Looped adapter, 3 passes", ORANGE)])
+R = {"No tight limit": {"Stock model": [27, 27, 28], "Looped adapter": [26, 27, 28]},
+     "Within 4,096 tokens": {"Stock model": [14, 17, 17], "Looped adapter": [15, 18, 18]}}
 for c, (name, arms) in enumerate(R.items()):
     ax = fig.add_axes([0.1 + c * 0.45, 0.2, 0.36, 0.5]); clean(ax)
     for k, ((arm, v), col) in enumerate(zip(arms.items(), ["#8f8d86", ORANGE])):

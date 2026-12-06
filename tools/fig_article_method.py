@@ -27,16 +27,16 @@ card(0.8, 4.5, "STEP 1", "Same examples",
       ("GSM8K, MATH and LeetCode", "881 training-set problems the model itself\nanswered correctly without thinking, twice")], gap=0.3, big_fs=14.5)
 arrow(5.38, 5.82)
 y = card(5.9, 4.3, "STEP 2", "Same training",
-     [("Supervised fine-tuning", "show a question with its worked answer,\nnudge the model to reproduce it"),
-      ("Model frozen", "only the small adapter is trained"),
-      ("1,800 steps", "three stages of 600, examples in the\nsame order for both versions")])
+     [("SFT with LoRA", "LoRA adapters, plus the gate for the\nlooped arm"),
+      ("Base model frozen", "only the adapter is trained"),
+      ("1,800 steps", "three stages of 600, examples in the\nsame order for both arms")])
 for k, (name, col) in enumerate([("with the loop", ORANGE), ("without the loop", BLUE)]):
     ax.add_patch(FancyBboxPatch((6.25 + k * 1.95, y - 0.45), 1.8 if k == 0 else 1.85, 0.6, boxstyle="round,pad=0,rounding_size=0.1", fc=col, ec="none"))
     ax.text(6.25 + k * 1.95 + (0.9 if k == 0 else 0.925), y - 0.15, name, fontsize=13.5, fontweight="bold", color="white", ha="center", va="center")
 arrow(10.28, 10.72)
-card(10.8, 4.4, "STEP 3", "Same test, same cap",
-     [("150 problems per test", "grade-school math, competition math,\nmixed-subject exam"),
-      ("16,384 tokens per answer", "for every version, the original included"),
+card(10.8, 4.4, "STEP 3", "Same test and budget",
+     [("150 problems per benchmark", "GSM8K, MATH-500, MMLU-Pro"),
+      ("16,384 tokens per answer", "for every arm, stock included"),
       ("Thinking ends at 14,336", "with the stop sentence from Qwen's\nown documentation"),
       ("Must answer", "a model that tries to stop mid-thought\nis made to finish and answer")])
 ax.text(0.8, 0.42, "Dropped: examples too long to fit in training, or with reasoning under 550 characters. No test problem, MATH-500 included, is in the training set.\nQwen4 was trained and paired the same way on its own examples: 2,185 of its own correct solutions, chosen for being much shorter than its usual reasoning.", fontsize=12, color=SEC, va="center", linespacing=1.5)

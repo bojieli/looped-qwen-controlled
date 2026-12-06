@@ -1,4 +1,4 @@
-"""Article figures built from real outputs of Qwen3.6-35B (first training run): reasoning side by side, per-problem scatter, medians."""
+"""Article figures built from real outputs of Qwen3.6-35B (first seed): reasoning side by side, per-problem scatter, medians."""
 import json, sys, textwrap, statistics as st
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -49,9 +49,9 @@ prob = item["prompt"].split("\n\nPut your final answer")[0].strip().replace("\n"
 assert S[pid]["ok"] and C[pid]["ok"] and O[pid]["ok"]
 FOOT = "Complete, unedited reasoning of each version on the same question; all answered correctly. Longer text is set smaller only so that all of it fits."
 traces("article/fig0_one_question.png", f"One question: Qwen3.6 thinks for {S[pid]['think_tokens']:,} tokens, {O[pid]['think_tokens']} with a looped adapter", prob,
-       [("Qwen3.6, original", GREY, S[pid], 0.04, 0.60, 4, 12), ("Qwen3.6 + looped adapter", ORANGE, O[pid], 0.665, 0.295, 1, 15)], FOOT)
-traces("article/fig2_three_versions.png", f"Training without a loop already gets to {C[pid]['think_tokens']} tokens; the loop reaches {O[pid]['think_tokens']}", prob,
-       [("Original", GREY, S[pid], 0.04, 0.41, 3, 12), ("Same training, no loop", BLUE, C[pid], 0.47, 0.245, 1, 13), ("Looped adapter", ORANGE, O[pid], 0.735, 0.225, 1, 13)], FOOT)
+       [("Stock Qwen3.6", GREY, S[pid], 0.04, 0.60, 4, 12), ("Qwen3.6 + looped adapter", ORANGE, O[pid], 0.665, 0.295, 1, 15)], FOOT)
+traces("article/fig2_three_versions.png", f"The no-loop control already gets to {C[pid]['think_tokens']} tokens; the loop reaches {O[pid]['think_tokens']}", prob,
+       [("Stock", GREY, S[pid], 0.04, 0.41, 3, 12), ("No-loop control", BLUE, C[pid], 0.47, 0.245, 1, 13), ("Looped adapter", ORANGE, O[pid], 0.735, 0.225, 1, 13)], FOOT)
 
 # shared chart helpers
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 15})
@@ -65,13 +65,13 @@ def clean(ax):
     ax.set_facecolor(BG)
     for s in ax.spines.values(): s.set_visible(False)
     ax.tick_params(length=0, colors=SEC)
-B = [("gsm8k_test", "Grade-school math"), ("math500", "Competition math"), ("mmlupro", "Mixed-subject exam")]
+B = [("gsm8k_test", "GSM8K"), ("math500", "MATH-500"), ("mmlupro", "MMLU-Pro")]
 
 # per-problem scatter: looped vs no-loop
 stats = {}
 fig = base("The looped adapter thinks less on most problems, but not all",
-           "Each dot is one problem: thinking tokens with the same training but no loop (across) and with the looped adapter (up).\nDots below the dashed line are problems where the looped adapter thought less.",
-           "Qwen3.6-35B, 150 problems per test (GSM8K, MATH-500, MMLU-Pro), first of five training runs. Both axes are logarithmic.")
+           "Each dot is one problem: thinking tokens for the no-loop control (across) and with the looped adapter (up).\nDots below the dashed line are problems where the looped adapter thought less.",
+           "Qwen3.6-35B, 150 problems per benchmark (GSM8K, MATH-500, MMLU-Pro), first of five seeds. Both axes are logarithmic.")
 for i, (k, name) in enumerate(B):
     S_, C_, O_ = arms(k); ids = sorted(set(C_) & set(O_))
     x = [max(C_[j]["think_tokens"], 20) for j in ids]; y = [max(O_[j]["think_tokens"], 20) for j in ids]
@@ -84,14 +84,14 @@ for i, (k, name) in enumerate(B):
     t = [100, 1000, 10000]; ax.set_xticks(t); ax.set_yticks(t); ax.set_xticklabels(["100", "1k", "10k"]); ax.set_yticklabels(["100", "1k", "10k"] if i == 0 else [])
     ax.set_title(name, loc="left", fontsize=19, fontweight="bold", color=INK, pad=30)
     ax.text(0, 1.03, f"looped thought less on {less} of {len(ids)}", transform=ax.transAxes, fontsize=13.5, color=SEC)
-    ax.set_xlabel("No loop: thinking tokens", color=SEC, fontsize=13.5, labelpad=8)
+    ax.set_xlabel("No-loop control: thinking tokens", color=SEC, fontsize=13.5, labelpad=8)
     if i == 0: ax.set_ylabel("Looped adapter: thinking tokens", color=SEC, fontsize=13.5, labelpad=8)
 fig.savefig("article/fig3_per_problem.png", dpi=120, facecolor=BG); plt.close(fig)
 
 # typical problem: medians of the three versions
-fig = base("Qwen3.6: training cuts thinking about 80%, the loop cuts more",
-           "Thinking tokens on a typical problem (median, log scale) for three versions of Qwen3.6-35B.",
-           "150 problems per test (GSM8K, MATH-500, MMLU-Pro), first of five training runs. Percentages are the reduction from the version to the right.")
+fig = base("Qwen3.6: SFT cuts thinking about 80%, the loop cuts more",
+           "Median thinking tokens (log scale) for three versions of Qwen3.6-35B.",
+           "150 problems per benchmark (GSM8K, MATH-500, MMLU-Pro), first of five seeds. Percentages are the reduction from the version to the right.")
 ax = fig.add_axes([0.2, 0.2, 0.73, 0.5]); clean(ax); meds = {}
 for yv, (k, name) in zip([2, 1, 0], B):
     m = [st.median(d[j]["think_tokens"] for j in d) for d in arms(k)]; meds[name] = m
@@ -106,7 +106,7 @@ for yv, (k, name) in zip([2, 1, 0], B):
 ax.set_xscale("log"); ax.set_xlim(90, 9000); ax.set_ylim(-0.7, 2.6); ax.minorticks_off(); ax.set_yticks([])
 ax.set_xticks([100, 300, 1000, 3000]); ax.set_xticklabels(["100", "300", "1,000", "3,000"]); ax.xaxis.grid(True, color=GRID, lw=1); ax.set_axisbelow(True)
 lx = 0.05
-for name, col in [("Looped adapter", ORANGE), ("Same training, no loop", BLUE), ("Original model", GREY)]:
+for name, col in [("Looped adapter", ORANGE), ("No-loop control", BLUE), ("Stock model", GREY)]:
     fig.patches.append(FancyBboxPatch((lx, 0.794), 0.016, 0.022, boxstyle="round,pad=0,rounding_size=0.003", fc=col, ec="none", transform=fig.transFigure, mutation_aspect=W / H))
     t = fig.text(lx + 0.023, 0.805, name, fontsize=15, color=INK, va="center"); fig.canvas.draw(); lx = t.get_window_extent().x1 / fig.bbox.width + 0.03
 fig.savefig("article/fig4_typical.png", dpi=120, facecolor=BG); plt.close(fig)

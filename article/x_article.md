@@ -1,6 +1,6 @@
 # Can a small looped adapter make a model think less? Yes for Qwen 3.5/3.6, no for Qwen4 and others
 
-![The complete reasoning of Qwen3.6 on one GSM8K question: 1,176 tokens for the original model, 191 with a looped adapter](fig0_one_question.png)
+![The complete reasoning of Qwen3.6 on one GSM8K question: 1,176 tokens for the stock model, 191 with a looped adapter](fig0_one_question.png)
 
 On this GSM8K question, stock Qwen3.6-35B writes 1,176 thinking tokens. The same model with a looped adapter writes 191. Both answer 26.
 
@@ -26,21 +26,21 @@ A looped adapter retrofits this onto a pretrained model. The base weights stay f
 
 The looped adapter differs from the stock model in two ways: it has a loop, and it was fine-tuned on concise traces. The published results do not separate the two. So every looped adapter we trained has a no-loop control: same base model, same data, same steps, same seed, LoRA only.
 
-![How each pair of adapters was made and tested: the same 7,320 training examples, the same 1,800 steps of supervised fine-tuning with the model frozen, and the same tests under the same cap on thinking](fig9_method.png)
+![How each pair of adapters was made and tested: the same 7,320 training examples, the same 1,800 steps of supervised fine-tuning with the model frozen, and the same benchmarks under the same thinking budget](fig9_method.png)
 
-For Qwen3.5 and Qwen3.6, both arms see the same 7,320 examples for 1,800 steps. Most are reasoning traces from two public Qwen3.8-27B distillation sets (Qwen3.8-27B-Distillation-40K and Qwen3.8-27B-multi-turn-agent-sft). The rest are program-tracing exercises and problems from the GSM8K, MATH and LeetCode training splits that the base model answered correctly without thinking. Evaluation is on 150 problems each from GSM8K, MATH-500 and MMLU-Pro (labelled grade-school math, competition math and mixed-subject exam in the figures), with the same thinking budget for every arm.
+For Qwen3.5 and Qwen3.6, both arms see the same 7,320 examples for 1,800 steps. Most are reasoning traces from two public Qwen3.8-27B distillation sets (Qwen3.8-27B-Distillation-40K and Qwen3.8-27B-multi-turn-agent-sft). The rest are program-tracing exercises and problems from the GSM8K, MATH and LeetCode training splits that the base model answered correctly without thinking. Evaluation is on 150 problems each from GSM8K, MATH-500 and MMLU-Pro, with the same thinking budget for every arm.
 
 Here is the opening question again with the control added.
 
-![The same question with the no-loop version added: training alone brings 1,176 tokens down to 307, and the loop brings it to 191](fig2_three_versions.png)
+![The same question with the no-loop control added: SFT alone brings 1,176 tokens down to 307, and the loop brings it to 191](fig2_three_versions.png)
 
 The control needs 307 tokens. SFT alone takes 1,176 down to 307; the loop takes 307 down to 191. The control enumerates every meal for weekdays and weekends and then verifies the total. The looped model counts four glasses a day, subtracts the weekend dinners, and stops.
 
-![Each dot is one problem; dots below the dashed line are problems where the looped adapter thought less than the no-loop version](fig3_per_problem.png)
+![Each dot is one problem; dots below the dashed line are problems where the looped adapter thought less than the no-loop control](fig3_per_problem.png)
 
 Per problem, on one seed, the looped adapter thinks less than the control on 118 of 150 GSM8K problems, 115 of 150 MATH-500 problems and 93 of 150 MMLU-Pro questions.
 
-![Thinking tokens on a typical problem for the original model, the no-loop version and the looped adapter](fig4_typical.png)
+![Median thinking tokens for the stock model, the no-loop control and the looped adapter](fig4_typical.png)
 
 At the median, SFT alone removes about 80% of the thinking tokens on all three benchmarks. The loop removes a further 42% on GSM8K, 40% on MATH-500 and 23% on MMLU-Pro. Any comparison of a looped adapter against the stock model alone is mostly measuring the SFT data.
 
@@ -48,7 +48,7 @@ At the median, SFT alone removes about 80% of the thinking tokens on all three b
 
 We trained five seeds on Qwen3.6 and two on Qwen3.5, the previous checkpoint of the same architecture.
 
-![Mean thinking tokens and accuracy, averaged over five training runs on Qwen3.6 and two on Qwen3.5](fig2_qwen36_loop.png)
+![Mean thinking tokens and accuracy, averaged over five seeds on Qwen3.6 and two on Qwen3.5](fig2_qwen36_loop.png)
 
 On Qwen3.6, the looped adapter used fewer mean thinking tokens than its control in all 15 seed-by-benchmark comparisons. The size of the saving varies widely by seed, from 10% to 72%. On Qwen3.5 it is 40–78% on both seeds.
 
@@ -56,7 +56,7 @@ The cost: on Qwen3.6 the looped adapter is about 1.5 to 2 points less accurate t
 
 **Closing the gate between the two passes brings the long reasoning back.**
 
-![With the gate closed, the looped adapter thinks almost as long as the original model](fig3_link_cut.png)
+![With the gate closed, the looped adapter thinks almost as long as the stock model](fig3_link_cut.png)
 
 As an ablation, we zeroed the gate of a trained looped adapter at inference, so the second pass sees nothing from the first. Mean thinking on GSM8K went from 253 tokens back to 2,145, against 2,822 for the stock model. It was longer on 150 of 150 problems, on three seeds, with accuracy unchanged.
 
@@ -66,7 +66,7 @@ The trained gate is only about 1% open. That small signal from the first pass is
 
 ## Across eight models, the loop cuts thinking reliably on only two
 
-![For each of eight models, the change in thinking from adding the loop, one dot per training run and test; only Qwen3.6-35B and Qwen3.5-35B sit clearly on the side where the loop helps](fig8_eight_models.png)
+![For each of eight models, the change in thinking from adding the loop, one dot per seed and benchmark; only Qwen3.6-35B and Qwen3.5-35B sit clearly on the side where the loop helps](fig8_eight_models.png)
 
 We ran the same looped-versus-control comparison on eight models. The figure shows every result, one dot per seed and benchmark. All 21 dots for the two 35B models are on the side where the loop thinks less. No other model looks like that.
 
@@ -83,7 +83,7 @@ We do not know what sets the two 35B models apart. They share an architecture, a
 
 ## On Qwen4, three looped designs do no better than the no-loop control
 
-![Thinking tokens on a typical problem for unmodified Qwen3.6 and unmodified Qwen4](fig5_stock_medians.png)
+![Median thinking tokens for stock Qwen3.6 and stock Qwen4](fig5_stock_medians.png)
 
 Stock Qwen4-35B already uses 25 to 37 times fewer thinking tokens than stock Qwen3.6-35B at the median, with accuracy 2 to 3 points lower. It still writes thousands of tokens on AIME and LiveCodeBench.
 
@@ -97,7 +97,7 @@ We trained four arms on that data, two seeds each: the no-loop control and three
 - **The revised design, from the same author, makes that gate easier to open.** The first pass's signal is RMS-matched and the gate gets a 12× learning rate.
 - **The third design has a per-token gate,** computed from each token's hidden state, as Z.ai describes for GLM-5.4.
 
-![Mean thinking tokens and accuracy on Qwen4 for the original model, the no-loop version and three looped designs](fig4_qwen4.png)
+![Mean thinking tokens and accuracy on Qwen4 for the stock model, the no-loop control and three looped designs](fig4_qwen4.png)
 
 No looped design separates from the control. The original design is 25% shorter on MATH-500 on one seed and no different on the other. No accuracy difference is consistent. On AIME 2024 all three looped designs lose slightly more problems than they win against the control on both seeds, within noise.
 
@@ -111,7 +111,7 @@ The three designs above are our own training runs. To rule out a difference in t
 
 **The reported LiveCodeBench gain, from 48.3% to 66.7%, did not appear in three reruns.**
 
-![Published scores for the Qwen4 looped adapter next to our three reruns of the same adapter and the original model](fig6_recheck.png)
+![Published scores for the Qwen4 looped adapter next to our three reruns of the same adapter and the stock model](fig6_recheck.png)
 
 We ran the published adapter three times with its author's own serving code, harness and settings. On LiveCodeBench v6 (60 problems), stock averaged 61.1% and looped 60.0%. On AIME 2024 it was 91.1% against 90.0%, and on AIME 2025 88.9% against 91.1%.
 
@@ -119,7 +119,7 @@ Paired wins and losses for the looped adapter against stock were 14 to 16 on Liv
 
 **The reported AIME 2024 gain, from 40% to 60%, is explained by a 4,096-token limit.**
 
-![The same three contest math runs scored two ways: with room to finish, and counting only answers finished within 4,096 tokens](fig7_token_limit.png)
+![The same three AIME 2024 runs scored two ways: with room to finish, and counting only answers finished within 4,096 tokens](fig7_token_limit.png)
 
 A result that keeps circulating says a looped Qwen4 lifts AIME 2024 from 40% to 60%. Those runs use a 4,096-token output limit.
 
