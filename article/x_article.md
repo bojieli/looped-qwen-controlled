@@ -24,7 +24,7 @@ A language model is a tall stack of layers. To produce each new token, the text 
 
 A looped model sends the text through its middle layers twice before moving on. Nothing is added to the stack; the same layers are simply used again. The hope is that the second pass lets the model do some of its reasoning silently, inside the network, so it needs to write less of it out.
 
-A looped adapter is the cheap way to get there. You keep an existing model exactly as it is and train a small add-on, a tiny fraction of the model's size, for a few hundred steps on a few thousand examples of short, correct reasoning. The add-on includes a gate: a dial that sets how much of the first pass the second pass is allowed to see.
+A looped adapter is the cheap way to get there. You keep an existing model exactly as it is and train a small add-on, a tiny fraction of the model's size, for a few hundred to a couple of thousand steps on a few thousand examples of short, correct reasoning. The add-on includes a gate: a dial that sets how much of the first pass the second pass is allowed to see.
 
 Adapters of this kind have been published for Qwen, with reports of much shorter reasoning and, on Qwen4, higher test scores.
 
@@ -34,13 +34,19 @@ Look again at the opening example. There, the looped adapter differs from the or
 
 The published results did not separate the two. So we set one rule. Every time we trained a looped adapter, we also trained a second adapter on the same model, with the same examples, for the same number of steps, but with the loop removed.
 
+**How we trained both versions: supervised fine-tuning of a small adapter, with the model itself frozen.** Supervised fine-tuning, or SFT, means showing the model a question together with a worked answer and nudging it to reproduce that answer. Only the adapter's weights change. We followed the original author's schedule of three stages of 600 steps each, 1,800 steps in all, and tested the final result of every run. The looped and no-loop versions saw the same examples in the same order.
+
+**What the training examples were, and how we filtered them.** We rebuilt the original author's training set from public sources. In its final stage it has 7,320 examples. About 4,500 are worked solutions to math, coding, logic and bug-fixing problems, with the reasoning written out, taken from public collections of answers by another Qwen model. Their reasoning runs to about 1,800 tokens on a typical example. The rest are answers given with no reasoning at all. Among these are 881 practice problems that the model being trained had itself answered correctly without thinking, each checked against the known answer and counted twice. Following the original recipe, we dropped examples too long to fit in training (2,048 tokens in the second stage, 4,096 in the third) and examples whose reasoning was shorter than 550 characters. No test problem appears in the training set.
+
+**How we capped thinking during testing.** Every version, the original model included, could write up to 16,384 tokens per answer. If its thinking reached 14,336 tokens, we ended the thinking with the stop sentence that Qwen's own documentation recommends and let the model write its answer. If a model tried to end its reply while still thinking, we made it close its thinking and answer instead. Without that second rule some trained models stopped mid-thought and never answered, which spoiled our early results, as described below.
+
 Here is the same question again, with that third version added in the middle.
 
 ![The same question with the no-loop version added: training alone brings 1,176 tokens down to 307, and the loop brings it to 191](fig2_three_versions.png)
 
 The version trained without a loop needs 307 tokens. Most of the gap has closed before the loop does anything: from 1,176 down to 307 is the training examples at work. The loop takes it from 307 to 191. Read the two short answers side by side and the difference is visible. The no-loop version counts every meal for weekdays and weekends and then verifies its total. The looped version counts four glasses a day, removes the weekend dinners, and stops.
 
-One question proves nothing, so here is the same comparison on every problem. We used three standard public tests of 150 problems each: grade-school word problems, competition math, and a mixed-subject multiple-choice exam. Every version had the same cap on how long it could think.
+One question proves nothing, so here is the same comparison on every problem. We used three standard public tests of 150 problems each: grade-school word problems, competition math, and a mixed-subject multiple-choice exam.
 
 ![Each dot is one problem; dots below the dashed line are problems where the looped adapter thought less than the no-loop version](fig3_per_problem.png)
 
@@ -155,7 +161,7 @@ Two of our early results were wrong. At first we did not cap thinking, and some 
 
 **A small looped adapter can shorten thinking further, but only on some models.** On Qwen3.5 and Qwen3.6 the effect is real and repeatable, and we can switch it off. On the other six models we tested, Qwen4 among them, it is missing or unreliable.
 
-**A small looped adapter never made a model more accurate.** That does not mean looping cannot. Z.ai says its new model GLM-5.4, which loops, is more accurate and writes 10–14% less than an equal-sized model that does not. But Z.ai retrained the whole model, spending about a tenth of the original training effort. Our adapters train for a few hundred steps and their gates barely open. The two results fit together: a second pass may be worth having, but only if the model is trained enough to use it.
+**A small looped adapter never made a model more accurate.** That does not mean looping cannot. Z.ai says its new model GLM-5.4, which loops, is more accurate and writes 10–14% less than an equal-sized model that does not. But Z.ai retrained the whole model, spending about a tenth of the original training effort. Our adapters train for at most a couple of thousand steps and their gates barely open. The two results fit together: a second pass may be worth having, but only if the model is trained enough to use it.
 
 ## Questions we cannot answer yet
 
