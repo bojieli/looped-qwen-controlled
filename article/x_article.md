@@ -8,11 +8,12 @@ That hidden reasoning is called thinking, and it is not free. Every thinking tok
 
 ## TL;DR
 
-We tested whether a small looped adapter makes Qwen think less. We ran more than 60 training runs, and paired every looped adapter with the same training done without a loop.
+We tested whether a small looped adapter makes a model think less. We tried it on eight open models in more than 60 training runs, and paired every looped adapter with the same training done without a loop.
 
-- **Qwen3.5 and Qwen3.6: yes.** Thinking falls by 80–90% from the original model. Most of that comes from the training examples, but the loop adds a real saving of its own, in all 15 of our comparisons.
+- **Qwen3.5 and Qwen3.6: yes.** Thinking falls by 80–90% from the original model. Most of that comes from the training examples, but the loop adds a real saving of its own, in all 21 of our comparisons on these two models.
 - **The loop's share is real.** Close the gate between the two passes and the long reasoning returns on every problem.
 - **Qwen4: no.** Three different looped designs did no better than the same training without a loop.
+- **Five other models: no reliable benefit.** On Qwen3-30B, Qwen3-Next-80B, Qwen3.8-27B, Qwen3.5-9B and gpt-oss-20b, the loop made no difference, changed direction between training runs, or made the model think more.
 - **Published score gains did not hold up.** The looped adapter published for Qwen4 reports a coding test score rising from 48.3% to 66.7%. In three reruns we measured 61.1% without it and 60.0% with it.
 - **The "40% to 60%" result is a token limit, not the loop.** A result that keeps circulating says a looped Qwen4 lifts a contest math score from 40% to 60%. Those tests stop the model after 4,096 tokens, which cuts off about 12 of the 30 answers. Given room to finish, Qwen4 scores 91% without the loop and 90% with it.
 - **Accuracy: never.** No looped adapter made any model more accurate.
@@ -53,7 +54,7 @@ On a typical problem, training alone removes about 80% of the thinking on all th
 
 This is the first lesson. Most of the shorter reasoning comes from the training examples. Anyone who credits the loop without this comparison is mostly measuring the examples.
 
-## The loop's extra saving repeats across five training runs, and on Qwen3.5
+## On Qwen3.5 and Qwen3.6 the loop's saving repeats in every training run, and closing the gate removes it
 
 The figures above come from one training run. A single run turned out to prove very little, so we trained everything five times on Qwen3.6 from different random starting points, and twice on Qwen3.5, the previous release of the same model design.
 
@@ -63,7 +64,7 @@ On Qwen3.6, five runs on three tests give 15 comparisons. The looped adapter tho
 
 There is a price. On Qwen3.6 the looped adapter answered slightly fewer math problems correctly, by about 1.5 to 2 percentage points. On the mixed-subject exam the two tied, and Qwen3.5 showed no loss. Using the middle layers twice also makes each token slower to produce, by about a third when many requests are served together. The saving in tokens is larger than that, so the looped adapter still comes out ahead on these two models.
 
-## Closing the gate between the two passes brings the long reasoning back
+**Closing the gate brings the long reasoning back.**
 
 ![With the gate closed, the looped adapter thinks almost as long as the original model](fig3_link_cut.png)
 
@@ -74,6 +75,25 @@ The long reasoning came straight back. Thinking on grade-school math went from 2
 We also tried feeding the second pass one fixed, average signal in place of what the first pass actually produced. The long reasoning came back just the same. So what shortens the thinking is the specific content of the first pass, token by token, and not a general nudge.
 
 What surprised us is how little of it flows. After training, the gate is only about 1% open. A trickle of information from the first pass is enough to tell the model it can stop thinking sooner.
+
+## Across eight models, the loop cuts thinking reliably on only two
+
+![For each of eight models, the change in thinking from adding the loop, one dot per training run and test; only Qwen3.6-35B and Qwen3.5-35B sit clearly on the side where the loop helps](fig8_eight_models.png)
+
+Qwen3.5 and Qwen3.6 are two of the eight models we tested. We ran the same comparison on all eight: a looped adapter against the same training without a loop. The figure shows every result, one dot for each training run on each test.
+
+The two 35B models stand alone. All 21 of their dots are on the side where the loop thinks less. No other model looks like that.
+
+- **Qwen3-30B**, an older model of the same general design, in three training runs: between 12% less and 9% more thinking. On grade-school math the looped adapter was shorter on half the problems and longer on the other half.
+- **Qwen3-Next-80B**, in one training run: the same on one test and 7% more on the other.
+- **gpt-oss-20b**, the one model from another maker, in one training run: the looped adapter thought 13% and 27% more.
+- **Qwen3.8-27B**, in three training runs: from 32% less to 18% more, with the direction changing from one run to the next.
+- **Qwen3.5-9B**, in three training runs: 20–50% less on competition math every time, but on grade-school math the looped adapter thought longer on more than half the problems in every run.
+- **Qwen4-35B**, the newest: no difference. The next section looks at it closely, because it is the model the published claims are about.
+
+The 80B, 27B and 9B models were tested before we gave every model the same cap on thinking, so treat those three as weaker evidence.
+
+We do not know what sets the two 35B models apart. They share one design and are consecutive releases, and both think at great length before any training, so there is a lot to cut. But Qwen3-30B also thinks at length, and the loop did nothing for it.
 
 ## On Qwen4, three looped designs do no better than training without a loop
 
@@ -97,11 +117,11 @@ The gates explain why. On Qwen4 they stayed almost completely shut after trainin
 
 The training did change Qwen4, but only in a way Qwen4 can already do by itself. Every trained version thought less than the original model and solved somewhat fewer coding problems as a result. Qwen4 comes with a built-in low-effort setting that makes the same trade. Most of our short examples had come from that setting, so in effect we taught the model a switch it already has.
 
-## On five other models the benefit is missing or unreliable
+## Two reported score gains on Qwen4 come from chance and a token limit, not the loop
 
-We ran the same comparison on five more open models. The looped adapter added nothing on three of them, gave opposite results in different training runs on a fourth, and helped on one test but not another on the fifth. The benefit appears to belong to one model family, not to looping in general.
+Two claims of higher scores from a looped Qwen4 are in wide circulation. Neither survived a closer look.
 
-## The published Qwen4 score gains did not appear in three reruns
+**The coding score.**
 
 ![Published scores for the Qwen4 looped adapter next to our three reruns of the same adapter and the original model](fig6_recheck.png)
 
@@ -111,7 +131,7 @@ On the coding test, the original Qwen4 averaged 61.1% and the looped adapter 60.
 
 The likely reason is chance. Run the very same unmodified model twice on these 60 coding problems, and between 6 and 12 of the results flip. One run on 60 problems cannot tell 48% from 67%. We sent our results to the author and have not yet had a reply. We will update this article if we do.
 
-## A 4,096-token limit explains the reported jump from 40% to 60%
+**The contest math score.**
 
 ![The same three contest math runs scored two ways: with room to finish, and counting only answers finished within 4,096 tokens](fig7_token_limit.png)
 
@@ -129,7 +149,7 @@ Two of our early results were wrong. At first we did not cap thinking, and some 
 
 **How long a model thinks is mostly a habit it learned in training.** The largest changes we measured had nothing to do with looping: an 80% drop from training Qwen3.6 on shorter examples, and a 25 to 37 times drop between Qwen3.6 and Qwen4.
 
-**A small looped adapter can add to that on some models.** On Qwen3.5 and Qwen3.6 the effect is real and repeatable, and we can switch it off. On Qwen4 and five other models it is missing or unreliable.
+**A small looped adapter can add to that on some models.** On Qwen3.5 and Qwen3.6 the effect is real and repeatable, and we can switch it off. On the other six models we tested, Qwen4 among them, it is missing or unreliable.
 
 **A small looped adapter never made a model more accurate.** That does not mean looping cannot. Z.ai says its new model GLM-5.4, which loops, is more accurate and writes 10–14% less than an equal-sized model that does not. But Z.ai retrained the whole model, spending about a tenth of the original training effort. Our adapters train for a few hundred steps and their gates barely open. The two results fit together: a second pass may be worth having, but only if the model is trained enough to use it.
 
