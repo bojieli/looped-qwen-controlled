@@ -13,7 +13,8 @@ We tested whether a small looped adapter makes Qwen think less. We ran more than
 - **Qwen3.5 and Qwen3.6: yes.** Thinking falls by 80–90% from the original model. Most of that comes from the training examples, but the loop adds a real saving of its own, in all 15 of our comparisons.
 - **The loop's share is real.** Close the gate between the two passes and the long reasoning returns on every problem.
 - **Qwen4: no.** Three different looped designs did no better than the same training without a loop.
-- **Published score gains did not hold up.** The gains reported for the Qwen4 looped adapter did not appear in three reruns. A widely shared jump from 40% to 60% is explained by a 4,096-token limit and chance.
+- **Published score gains did not hold up.** The looped adapter published for Qwen4 reports a coding test score rising from 48.3% to 66.7%. In three reruns we measured 61.1% without it and 60.0% with it.
+- **The "40% to 60%" result is a token limit, not the loop.** A result that keeps circulating says a looped Qwen4 lifts a contest math score from 40% to 60%. Those tests stop the model after 4,096 tokens, which cuts off about 12 of the 30 answers. Given room to finish, Qwen4 scores 91% without the loop and 90% with it.
 - **Accuracy: never.** No looped adapter made any model more accurate.
 
 ## A looped adapter runs the model's middle layers twice
