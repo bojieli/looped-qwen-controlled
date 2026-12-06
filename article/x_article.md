@@ -1,4 +1,4 @@
-# Can a small looped adapter make Qwen think less? Yes for Qwen3.5 and Qwen3.6, no for Qwen4.
+# Can a small looped adapter make a model think less? Yes for Qwen 3.5/3.6, no for Qwen4 and others
 
 ![The complete reasoning of Qwen3.6 on one GSM8K question: 1,176 tokens for the original model, 191 with a looped adapter](fig0_one_question.png)
 

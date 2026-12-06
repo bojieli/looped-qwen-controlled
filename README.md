@@ -1,6 +1,6 @@
 # Looped Qwen, with a control
 
-Can a small "looped" adapter make Qwen think less? **Yes for Qwen3.5 and Qwen3.6, no for Qwen4.**
+Can a small looped adapter make a model think less? **Yes for Qwen 3.5/3.6, no for Qwen4 and others.**
 
 This repository holds the code, training data, per-problem model outputs and figures behind the
 article in [`article/x_article.md`](article/x_article.md). Adapter checkpoints are on Hugging Face:
