@@ -12,9 +12,8 @@ We tested whether a small looped adapter makes a model think less. We tried it o
 
 - **Qwen3.5 and Qwen3.6: yes.** Thinking falls by 80–90% from the original model. Most of that comes from the training examples, but the loop adds a real saving of its own, in all 21 of our comparisons on these two models.
 - **The loop's share is real.** Close the gate between the two passes and the long reasoning returns on every problem.
-- **Qwen4: no.** Three different looped designs did no better than the same training without a loop.
+- **Qwen4: no, and the published gains do not hold up.** Three looped designs we trained ourselves did no better than the same training without a loop. The looped adapter already published for Qwen4 reports a coding test score rising from 48.3% to 66.7%. In three reruns of that adapter we measured 61.1% without it and 60.0% with it.
 - **Five other models: no reliable benefit.** On Qwen3-30B, Qwen3-Next-80B, Qwen3.8-27B, Qwen3.5-9B and gpt-oss-20b, the loop made no difference, changed direction between training runs, or made the model think more.
-- **Published score gains did not hold up.** The looped adapter published for Qwen4 reports a coding test score rising from 48.3% to 66.7%. In three reruns we measured 61.1% without it and 60.0% with it.
 - **The "40% to 60%" result is a token limit, not the loop.** A result that keeps circulating says a looped Qwen4 lifts a contest math score from 40% to 60%. Those tests stop the model after 4,096 tokens, which cuts off about 12 of the 30 answers. Given room to finish, Qwen4 scores 91% without the loop and 90% with it.
 - **Accuracy: never.** No looped adapter made any model more accurate.
 
@@ -119,7 +118,7 @@ The training did change Qwen4, but only in a way Qwen4 can already do by itself.
 
 ## Two reported score gains on Qwen4 come from chance and a token limit, not the loop
 
-Two claims of higher scores from a looped Qwen4 are in wide circulation. Neither survived a closer look.
+The three designs above are ones we trained ourselves. Someone could fairly object that the adapter already published for Qwen4 was trained differently and might do better. So we tested that adapter directly, exactly as released. Two claims of higher scores from it are in wide circulation. Neither survived a closer look.
 
 **The coding score.**
 
@@ -128,6 +127,8 @@ Two claims of higher scores from a looped Qwen4 are in wide circulation. Neither
 The looped adapter published for Qwen4 reports that it raises the score on a coding test from 48.3% to 66.7%, with gains on contest math as well. We downloaded that adapter and ran it three times, using its author's own code and settings.
 
 On the coding test, the original Qwen4 averaged 61.1% and the looped adapter 60.0%. On the two contest math tests the results were 91.1% against 90.0%, and 88.9% against 91.1%. We found no gain.
+
+Counting problem by problem tells the same story. On coding, the looped adapter solved 14 problems the original missed and missed 16 the original solved. On the two contest math tests those counts were 2 against 3, and 3 against 1. We also repeated everything with the same cap on thinking for both models, and the picture did not change.
 
 The likely reason is chance. Run the very same unmodified model twice on these 60 coding problems, and between 6 and 12 of the results flip. One run on 60 problems cannot tell 48% from 67%. We sent our results to the author and have not yet had a reply. We will update this article if we do.
 
@@ -140,6 +141,10 @@ A result that keeps circulating says a looped Qwen4 lifts a contest math score f
 That limit changes what the test measures. Qwen4 often needs more room than that on contest math: in our runs, 12 or 13 of the 30 problems took more than 4,096 tokens, for the original model and the looped one alike. Any answer cut off at the limit counts as wrong. So a model that scores 91% with room to finish scores about half that when it is cut short.
 
 We recounted our own three runs, crediting only answers that were correct and finished within 4,096 tokens. The original model scored 53% and the looped adapter 57%, a gap of one problem. The original model alone moved between 14 and 17 solved from run to run. With a tight limit and a single run, a swing from 40% to 60% is what chance looks like. Given room to finish, the two models score 91% and 90%.
+
+A looped model could still earn a real advantage under a tight limit if it reached its answers in fewer tokens. This one does not. In our runs it used about as many tokens per problem as the original model, between 6,100 and 8,900 against 6,700 to 8,500. On the second contest math test the same recount gives 46% for the original and 47% for the looped adapter. Running the middle layers three times, as these reports do, also made the model about 1.8 times slower per token in our measurements.
+
+One caution about our own numbers here: they are a recount of full-length runs, not a rerun with the limit enforced.
 
 ## Two of our own early results were wrong until every model had the same thinking cap
 
