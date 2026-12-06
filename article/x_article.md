@@ -2,7 +2,7 @@
 
 ![The complete reasoning of Qwen3.6 on one GSM8K question: 1,176 tokens for the stock model, 191 with a looped adapter](fig0_one_question.png)
 
-On this GSM8K question, stock Qwen3.6-35B writes 1,176 thinking tokens. The same model with a looped adapter writes 191. Both answer 26.
+On this GSM8K question, stock Qwen3.6-35B writes 1,176 thinking tokens. The same model with a looped adapter writes 191. Both answers are correct.
 
 ## TL;DR
 
