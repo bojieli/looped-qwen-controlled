@@ -1,5 +1,7 @@
 # Looped Qwen3.5-9B — authors' recipe, with the control they never ran
 
+> **Historical working notes.** Written while the project was running and kept for the record. Parts are superseded: early results here predate the shared thinking budget, the link ablations, the per-token-gate and revised designs, and all Qwen4 work. The current numbers are in [`RESULTS.md`](../RESULTS.md) and the article in [`article/x_article.md`](../article/x_article.md). File names such as `RESULTS_9B.md` in the text refer to the `WORKING_NOTES_*.md` files in this folder.
+
 Replication of the "Looped Qwen3.8-27B" post's multi-stage recipe on Qwen3.5-9B, with a
 matched **no-loop control** at every stage. The control is the same retrofit, same LoRA
 budget, same data, same step count, but with no loop state: `--mode anchor_reset --no-mixer

@@ -6,6 +6,10 @@ This repository holds the code, training data, per-problem model outputs and fig
 article in [`article/x_article.md`](article/x_article.md). Adapter checkpoints are on Hugging Face:
 <https://huggingface.co/boj-pine/looped-qwen-controlled-adapters>.
 
+Read the article: [English](https://01.me/en/2026/12/looped-adapter-qwen-think-less/) ·
+[中文](https://01.me/2026/12/looped-adapter-qwen-think-less/). The looped adapter design, code and
+published adapters tested here are by Jason Titus ([@jasontitus](https://x.com/jasontitus)).
+
 ![Across eight models, a looped adapter cuts thinking reliably on only two](article/fig8_eight_models.png)
 
 ## What a looped adapter is
@@ -54,14 +58,15 @@ Caveats: the Qwen3.x thinking-token results use the final training checkpoint fo
 Qwen4 results use the checkpoint with the lowest held-out loss for every arm. The 9B, 27B and 80B
 rows were scored without the thinking budget. The 80B and gpt-oss rows are one seed each.
 
-`RESULTS*.md` are the working notes written during the project. They are kept for the record and
-are **partly superseded**; where they disagree with the article, the article is current.
+[`RESULTS.md`](RESULTS.md) has the current tables. `notes/` holds the working notes written during
+the project; they are kept for the record and are partly superseded.
 
 ## Layout
 
 | Path | Contents |
 |---|---|
 | `article/` | The article and its figures |
+| `RESULTS.md`, `notes/` | Current result tables; historical working notes |
 | `figs/` | Other figures, including stock Qwen3.6 vs Qwen4 comparisons |
 | `loopedqwen/` | Model and training code (see Attribution) |
 | `tools/` | Our evaluation, staging, analysis and figure scripts for the Qwen3.x runs (MLX) |

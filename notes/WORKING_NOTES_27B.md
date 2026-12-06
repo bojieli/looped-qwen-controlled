@@ -1,5 +1,7 @@
 # Qwen3.8-27B — the article's own model, with controls
 
+> **Historical working notes.** Written while the project was running and kept for the record. Parts are superseded: early results here predate the shared thinking budget, the link ablations, the per-token-gate and revised designs, and all Qwen4 work. The current numbers are in [`RESULTS.md`](../RESULTS.md) and the article in [`article/x_article.md`](../article/x_article.md). File names such as `RESULTS_9B.md` in the text refer to the `WORKING_NOTES_*.md` files in this folder.
+
 The "Looped Qwen3.8-27B" post reports its results on this model. Here it is with the two things
 the post lacks: a matched no-loop control, and a stock baseline measured at a budget large
 enough not to truncate.

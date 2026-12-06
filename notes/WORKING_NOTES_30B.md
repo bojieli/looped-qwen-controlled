@@ -1,5 +1,7 @@
 # Qwen3-30B-A3B — the second MoE, replicating the Qwen3.6-35B-A3B result
 
+> **Historical working notes.** Written while the project was running and kept for the record. Parts are superseded: early results here predate the shared thinking budget, the link ablations, the per-token-gate and revised designs, and all Qwen4 work. The current numbers are in [`RESULTS.md`](../RESULTS.md) and the article in [`article/x_article.md`](../article/x_article.md). File names such as `RESULTS_9B.md` in the text refer to the `WORKING_NOTES_*.md` files in this folder.
+
 Independent replication of the MoE finding on a different MoE: 48 layers and 128 experts x 768
 wide, versus Qwen3.6-35B-A3B's 40 layers and 256 x 512, from a different pretraining run and
 model generation, with active parameters held at ~3B. Same recipe (v2 -> 1A -> 1B), same matched

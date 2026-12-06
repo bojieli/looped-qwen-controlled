@@ -1,5 +1,7 @@
 # Looped Qwen3.6-35B-A3B (MoE) — authors' recipe with a matched no-loop control
 
+> **Historical working notes.** Written while the project was running and kept for the record. Parts are superseded: early results here predate the shared thinking budget, the link ablations, the per-token-gate and revised designs, and all Qwen4 work. The current numbers are in [`RESULTS.md`](../RESULTS.md) and the article in [`article/x_article.md`](../article/x_article.md). File names such as `RESULTS_9B.md` in the text refer to the `WORKING_NOTES_*.md` files in this folder.
+
 Same protocol as `RESULTS_9B.md`: the article's multi-stage recipe (v2 concise warm start ->
 stage 1A -> stage 1B), run twice — once with recurrent depth, once with a matched control that
 has no loop state (`--mode anchor_reset --no-mixer --force-passes 2 --lora-rank 24`). Core
